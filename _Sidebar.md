@@ -1,3 +1,3 @@
 # Abgaben
 ## Design Sprint
-* [REST Verben](https://github.com/feyzakeles/WBA2SS20KelesEser/wiki/REST-Verben-V3)
+* [Sprint Tag 1](https://github.com/feyzakeles/Projekt-1/wiki/Sprint-Tag-1)
