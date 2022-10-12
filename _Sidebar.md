@@ -1,2 +1,2 @@
 # Abgaben
-## Sprinttag 1
+## Design Sprint
