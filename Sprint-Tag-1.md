@@ -1,4 +1,4 @@
-1. # Bestimmung der Teamrollen 
+# Bestimmung der Teamrollen 
 
 Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen wird bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung des ganzen Team entschieden, dass D.RS der Moderator und F.K die Entscheiderin sind. Somit wurden die Teamrollen zugeordnert.
 
