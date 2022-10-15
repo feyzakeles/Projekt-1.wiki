@@ -15,3 +15,7 @@ Sie hat ihn ein paar Fragen gestellt unter anderem wieso sterben Bienen aus und 
 
 Nachher fand ein Voting über die HMW-Fragen statt und wurden den gewonnenen Konzepten entnommen und am Board gehängt, um sie unter die Lupe zu nehmen. Bezüglich dieses Problems bzw. der HMW auf Notizen gestellten Fragen und die gewonnen Konzepten haben wir eine Diskussionsrunde durchgeführt und am Ende schlussgefolgert, dass die ideale Lösung wäre, eine Webseite aufs Internet zu erstellen, über die man die Leute schulen kann, sodass ihnen bewusst sein werden, was das Aussterben der Bienen verursacht.?
 
+
+# Das Langfristige Ziel
+
+Nun kommt der nächste Schritt im Fokus. So erhielt jedes Teammitglied außer der Entscheiderin einen Haftnotizzettel und schrieb darauf, was seiner Meinung nach das langfristige Ziel in zwei Jahre sein sollte. Da wurde wieder gewählt, um anzuschauen, worüber das Team als Langfristige Ziel am meisten betrachtet. Nachher hat die Entscheiderin bestimmt, welches das langfristige Ziel von denen gewonnen ist, und zwar „in 2 Jahren, mehrere Blühpflanzen ernten, In Landschaft, Haus (Garten, Balkonen), damit Bienen nicht von Hunger sterben“
