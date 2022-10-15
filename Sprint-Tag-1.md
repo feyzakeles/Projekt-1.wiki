@@ -22,7 +22,7 @@ Nun kommt der nächste Schritt im Fokus. So erhielt jedes Teammitglied außer de
 
 # Die Frageliste des Sprints 
 
-Jetzt fokussieren wir auf das Fragenliste. So hat jeder im Team zwei pessimistische Punkten notiert, die jeweils aus eigener Sicht als größte Herausforderungen bezeichnet wären. Nachher fand eine Abstimmung statt um die 3 wichtigste Herausforderungen bzw. Sprint Fragen, die mit dem langfristigen Ziel verbunden sind, zu konkretisieren.  Die Frage des Sprint, die von der Entscheiderin gewählt wurde, ist im Fettdruck markiert :  
+Jetzt fokussieren wir auf das Fragenliste. So hat jeder im Team zwei pessimistische Punkten notiert, die jeweils aus eigener Sicht als größte Herausforderungen bezeichnet wären. Nachher fand eine Abstimmung statt um die 3 wichtigste Herausforderungen bzw. Sprint Fragen, die mit dem langfristigen Ziel verbunden sind, zu konkretisieren.  Die Frage des Sprints, die von der Entscheiderin gewählt wurde, ist im Fettdruck markiert :  
 
 Die Fragen sind : 
 -	Wie Können Menschen mehr bewusst auf den Schutz den Bienen machen ?
