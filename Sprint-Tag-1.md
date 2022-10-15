@@ -27,4 +27,4 @@ Jetzt fokussieren wir auf das Fragenliste. So hat jeder im Team zwei pessimistis
 Die Fragen sind : 
 -	Wie Können Menschen mehr bewusst auf den Schutz den Bienen machen ?
 -	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu Wecken?
-- **	Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
+* **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
