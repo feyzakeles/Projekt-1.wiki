@@ -25,7 +25,6 @@ Nun kommt der nächste Schritt im Fokus. So erhielt jedes Teammitglied außer de
 Jetzt fokussieren wir auf das Fragenliste. So hat jeder im Team zwei pessimistische Punkten notiert, die jeweils aus eigener Sicht als größte Herausforderungen bezeichnet wären. Nachher fand eine Abstimmung statt um die 3 wichtigste Herausforderungen bzw. Sprint Fragen, die mit dem langfristigen Ziel verbunden sind, zu konkretisieren.  Die Frage des Sprint ist im Fettdruck markiert :  
 
 Die Fragen sind : 
-
 -	Wie Können Menschen mehr bewusst auf den Schutz den Bienen machen ?
 -	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu Wecken?
 * **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
