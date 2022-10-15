@@ -1,4 +1,4 @@
-# Bestimmung der Teamrollen 
+1. # Bestimmung der Teamrollen 
 
 Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen wird bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung des ganzen Team entschieden, dass D.RS der Moderator und F.K die Entscheiderin sind. Somit wurden die Teamrollen zugeordnert.
 
@@ -27,4 +27,4 @@ Jetzt fokussieren wir auf das Fragenliste. So hat jeder im Team zwei pessimistis
 Die Fragen sind : 
 -	Wie Können Menschen mehr bewusst auf den Schutz den Bienen machen ?
 -	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu Wecken?
-*	Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?
+* *	Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?
