@@ -20,7 +20,7 @@ Nachher fand ein Voting über die HMW-Fragen statt und wurden den gewonnenen Kon
 
 Nun kommt der nächste Schritt im Fokus. So erhielt jedes Teammitglied außer der Entscheiderin einen Haftnotizzettel und schrieb darauf, was seiner Meinung nach das langfristige Ziel in zwei Jahre sein sollte. Da wurde wieder gewählt, um anzuschauen, worüber das Team als Langfristige Ziel am meisten betrachtet. Nachher hat die Entscheiderin bestimmt, welches das langfristige Ziel von denen gewonnen ist, und zwar „in 2 Jahren, mehrere Blühpflanzen ernten, In Landschaft, Haus (Garten, Balkonen), damit Bienen nicht von Hunger sterben“
 
-Sprint Fragenliste 
+# Die Frageliste des Sprints 
 
 Jetzt fokussieren wir auf das Fragenliste. So hat jeder im Team zwei pessimistische Punkten notiert, die jeweils aus eigener Sicht als größte Herausforderungen bezeichnet wären. Nachher fand eine Abstimmung statt um die 3 wichtigste Herausforderungen bzw. Sprint Fragen, die mit dem langfristigen Ziel verbunden sind, zu konkretisieren.  Die Frage des Sprint ist mit einem Stern gezeichnet :  
 
