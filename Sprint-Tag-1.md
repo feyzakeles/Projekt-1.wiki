@@ -7,4 +7,11 @@ Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und a
 
 Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Wir haben uns also am Wochenende davor getroffen und begonnen, die verschiedenen Experten zu recherchieren, die wir gerne interviewen würden.  Wir wollten wissen, welche Experten aus dem Bereich "Bienen" für ein Interview in Frage kommen würden. Wir formulierten eine E-Mail und schickten sie an die verschiedenen Experten, die wir gefunden zu haben glaubten. Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
 
-# Expert interviews & "How Might We...? notes
+# Expert interviews & HMW & Voting
+
+Nach einer kurzfristigen Recherche aufs Internet konnten wir mit einem Experten (Imker) in Kontakt treten.  Zuerst haben wir ihm unser Interesse am Thema „“Bienen aussterben“ gezeigt und ihn zu einem Interview bezüglich unseres Projektes eingeladen. So nahm er gerne die Einladung entgangen und wir haben demnach einen Termin mit ihm ausgemacht. Nachher hat dat Team mit ihm getroffen und die Entscheiderin F.k hat das Gespräch mit ihm anfangs geführt.
+
+Sie hat ihn ein paar Fragen gestellt unter anderem wieso sterben Bienen aus und was können wir dagegen tun, um dies zu verhindern und das Leben der Bienen aufrechtzuerhalten? Der Experte hat ausführlich auf die Fragen eingegangen und er hat unser Interesse an mehreren Punkten geweckt. Währenddessen hat jedes Teammitglied seine eigenen Notizen in positive HMW-Fragen umgewandelt. (vgl.Miro board). Dadurch wurde das Problem konkreter festgestellt über das Aussterben der Bienen.
+
+Nachher fand ein Voting über die HMW-Fragen statt und wurden den gewonnenen Konzepten entnommen und am Board gehängt, um sie unter die Lupe zu nehmen. Bezüglich dieses Problems bzw. der HMW auf Notizen gestellten Fragen und die gewonnen Konzepten haben wir eine Diskussionsrunde durchgeführt und am Ende schlussgefolgert, dass die ideale Lösung wäre, eine Webseite aufs Internet zu erstellen, über die man die Leute schulen kann, sodass ihnen bewusst sein werden, was das Aussterben der Bienen verursacht.?
+
