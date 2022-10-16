@@ -5,18 +5,19 @@ Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag 
 Deshalb haben wir uns den Lösung Ansatz gewidmet 2 Team-Mitglieder aus unserer Gruppe zu befragen die in diesem Fall das nötige Know-How besitzen um die Interview Fragen Professionell beantworten zu können. 
 Dadurch das Merve Eser im vorigen Semester sich mit Projekt 3 und der Thematik mit dem Aussterben von Bienen auseinandergesetzt hat und Walid Alghanim in seinem Umfeld Freunde hat die sich mit Imkerei beschäftigen konnten wir am Montag unser Experteninterview durchführen.
 
+Dennoch haben wir uns dafür entschieden für das Projekt 1 einen Experten heran zu holen.
+Wir haben uns Per Email mit Ihm verständigt und sind dabei ein Termin mit Ihm zu vereinbaren für die nächsten Wochen.
+
 # Bestimmung der Teamrollen 
 
 Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen kann bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung des ganzen Team entschieden, dass Danyal Rafiei Samany der Moderator und Feyza Keles die Entscheiderin sind. Somit wurden die Teamrollen zugeordnet.
 
+# How Might We & Voting
 
-# Experteninterview & How Might We & Voting
+Durch unser Interview von unseren 2 Teammitgliedern konnten wir die HMW-Fragen ableiten und zu einem gewonnen Konzept einordnen. Wir entschieden uns dafür, eine Webseite zu erstellen, die den Fokus auf das Buchen von Schulungen für Imkerei bereitstellen soll.
 
-Nach einer kurzfristigen Recherche im Internet konnten wir mit einem Experten (Imker) in Kontakt treten.  Zuerst haben wir ihm unser Interesse am Thema „“Bienen aussterben“ gezeigt und ihn zu einem Interview bezüglich unseres Projektes eingeladen. So nahm er gerne die Einladung entgangen und wir haben demnach einen Termin mit ihm ausgemacht. Nachher hat dat Team mit ihm getroffen und die Entscheiderin F.k hat das Gespräch mit ihm anfangs geführt.
+Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen, jegliche gewonnene Information zu analysieren. Dadurch konnten wir eine Diskussionsrunde durchführen und am Ende schlussfolgern, dass die Ideale Lösung eine Webseite mit dem Fokus auf einem Buchungstool für Schulungen sei, sodass Hobbygärtner und unerfahrene Menschen deren Wissen und Handlungen da durch verbessern können.
 
-Sie hat ihn ein paar Fragen gestellt unter anderem wieso sterben Bienen aus und was können wir dagegen tun, um dies zu verhindern und das Leben der Bienen aufrechtzuerhalten? Der Experte hat ausführlich auf die Fragen eingegangen und er hat unser Interesse an mehreren Punkten geweckt. Währenddessen hat jedes Teammitglied seine eigenen Notizen in positive HMW-Fragen umgewandelt. (vgl.Miro board). Dadurch wurde das Problem konkreter festgestellt über das Aussterben der Bienen.
-
-Nachher fand ein Voting über die HMW-Fragen statt und wurden den gewonnenen Konzepten entnommen und am Board gehängt, um sie unter die Lupe zu nehmen. Bezüglich dieses Problems bzw. der HMW auf Notizen gestellten Fragen und die gewonnen Konzepten haben wir eine Diskussionsrunde durchgeführt und am Ende schlussgefolgert, dass die ideale Lösung wäre, eine Webseite aufs Internet zu erstellen, über die man die Leute schulen kann, sodass ihnen bewusst sein werden, was das Aussterben der Bienen verursacht.?
 
 
 # Das Langfristige Ziel
