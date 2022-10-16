@@ -1,13 +1,13 @@
+# Vorbereitung von Experteninterview (Wochenende)
+
+Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Wir haben uns also am Wochenende davor getroffen und begonnen, die verschiedenen Experten zu recherchieren, die wir gerne interviewen würden.  Wir wollten wissen, welche Experten aus dem Bereich "Bienen" für ein Interview in Frage kommen würden. Wir formulierten eine E-Mail und schickten sie an die verschiedenen Experten, die wir gefunden hatten. Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
+
 # Bestimmung der Teamrollen 
 
 Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen kann bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung des ganzen Team entschieden, dass Danyal Rafiei Samany der Moderator und Feyza Keles die Entscheiderin sind. Somit wurden die Teamrollen zugeordnet.
 
 
-# Vorbereitung von Experteninterview (Wochenende)
-
-Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Wir haben uns also am Wochenende davor getroffen und begonnen, die verschiedenen Experten zu recherchieren, die wir gerne interviewen würden.  Wir wollten wissen, welche Experten aus dem Bereich "Bienen" für ein Interview in Frage kommen würden. Wir formulierten eine E-Mail und schickten sie an die verschiedenen Experten, die wir gefunden zu haben glaubten. Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
-
-# Expert interviews & HMW & Voting
+# Experteninterview & How Might We & Voting
 
 Nach einer kurzfristigen Recherche aufs Internet konnten wir mit einem Experten (Imker) in Kontakt treten.  Zuerst haben wir ihm unser Interesse am Thema „“Bienen aussterben“ gezeigt und ihn zu einem Interview bezüglich unseres Projektes eingeladen. So nahm er gerne die Einladung entgangen und wir haben demnach einen Termin mit ihm ausgemacht. Nachher hat dat Team mit ihm getroffen und die Entscheiderin F.k hat das Gespräch mit ihm anfangs geführt.
 
