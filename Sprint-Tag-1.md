@@ -22,6 +22,8 @@ Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen
 
 In dem Part sollten wir den Fokus auf das Langfristige Ziel setzten, so sollte jedes Teammitglied außer der Entscheiderin ein Langfristiges Ziel überlegen was innerhalb der nächsten 2 Jahre sein sollte. Anschließend fand wieder ein Voting innerhalb des Teams statt, um zu schauen was als Langfristiges Ziel betrachtet werden sollte. Durch Ihre zusätzliche Stimme hat die Entscheiderin sich mit den Langfristigen Zielen auseinander gesetzt und hat sich anschließend für den Punkt "In 2 Jahren durch eine Plattform die Möglichkeit bieten, Menschen das benötigte Wissen für das erhalten von Bienen zu fördern und durch das ernten von Blühpflanzen den Lebensraum der Bienen innerhalb Deutschland zu erweitern".
 
+![Projekt 1](https://user-images.githubusercontent.com/92949283/196032004-eb3e028b-3109-4f2e-95f3-9edd0f94c019.jpeg)
+
 # Die Frageliste des Sprints 
 
 Wir haben uns in diesem Part auf die Frageliste Fokussiert. So hat jeder im Team 2 Punkte notiert, die jeweils aus eigener Sicht als größte Herausforderungen dargestellt wird. Dadurch haben wir nach 15 Minuten eine Abstimmung durchgeführt die uns die 3 Wichtigsten Herausforderungen bzw. Sprint-Fragen aufzeigt. 
