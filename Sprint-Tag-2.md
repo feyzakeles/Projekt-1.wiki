@@ -9,12 +9,10 @@ Zunächst haben wir unsere unterschiedlichen Ideen und Links zu Webseiten sowie 
 
 Nach einer kurzen Pause begannen wir, über die Ideen abzustimmen, die uns am besten erschienen, allerdings, ohne dass jeder Teilnehmer seine Ideen zunächst in Form einer Crasy 8 skizziert hatte. Glücklicherweise erklärte uns der Leiter noch einmal, wie es weitergehen sollte.
 
-# 4 Step Sketch
-## Schritt 1: Notes
-## Schritt 2: Ideas
-## Schritt 3: Crazy 8-s
-## Schritt 4: Solution sketch
-
 ![Crasy 8](https://user-images.githubusercontent.com/92949283/196044225-d0d64062-83ba-4997-ad8e-1e2b3f436d43.jpeg)
+
+Die Konzepte wurden dann noch einmal in Form von Crazy 8s vorgestellt. Jeder Teilnehmer erklärte vor der Gruppe seine verschiedenen Entwürfe und während der Erklärungen führte ein Teilnehmer das Protokoll durch. Daraufhin hatten wir einige Minuten Zeit, in denen jeder über die Ideen abstimmen konnte, die er für das Erreichen des Ziels für interessant fand. Anschließend fokussierten wir uns auf die Kärtchen mit mehreren Punkten und klärten die noch offenen Fragen.
+
+
 
 
