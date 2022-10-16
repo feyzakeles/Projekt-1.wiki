@@ -28,3 +28,14 @@ Die Fragen sind :
 -	Wie Können Menschen mehr bewusst auf den Schutz den Bienen machen ?
 -	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu Wecken?
 * **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
+
+# Map
+
+Und nun liegt das Hauptaugenmerk auf den letzten, aber auch wichtigen Schritt im ersten Tag des Sprints, nämlich Erstellung der Karte (Englisch: Map).  
+
+Wir haben uns als Team ganz genau überlegt, wie der Weg sein sollte, um die gezielten Personen auf dem zu zeichnenden Weg anzuziehen und letztendlich unser Produkt (Webseite) zu nutzen.  So haben wir die hoher Level-Karte mit den wichtigsten Berührungspunkten, die Aktoren und das endliche Ziel bestimmt. 
+
+Die Aktoren wären dann der Benutzer (Kunde), und wir, natürlich wir als Aktoren gehen wir ganz anderes auf dem Weg zum endlichen Ziel im Vergleich zum Benutzer. So der Benutzer nutzt das Service wobei wir pflegen dies.
+
+Die Berührungspunkte sind wie fast alle Hohe Level-Karten, und zwar entdecken, lernen oder erfahren, verwenden und das endliche Ziel. So als Beispiel zeigen wir es, wie ein Kunde unser Ziel erreicht.  Anfangs entdeckt der Benutzer unser Service über die Suche in Google oder die Sozial Medien (Facebook…usw). Dann erfährt er/sie darüber durch die Imkerei-Verbände in der Nähe oder das Studieren der Webseite. Nachher überzeugt er/sie von unserem Service und verwendet er/sie unsere Webseite „Healthy bees“ um das Ziel zu erreichen, nämlich neue Schulung buchen. Um mehr darüber zu erfahren vgl. Miro board. 
+
