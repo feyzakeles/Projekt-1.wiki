@@ -13,6 +13,6 @@ Nach einer kurzen Pause begannen wir, über die Ideen abzustimmen, die uns am be
 
 Die Konzepte wurden dann noch einmal in Form von Crazy 8s vorgestellt. Jeder Teilnehmer erklärte vor der Gruppe seine verschiedenen Entwürfe und während der Erklärungen führte ein Teilnehmer das Protokoll durch. Daraufhin hatten wir einige Minuten Zeit, in denen jeder über die Ideen abstimmen konnte, die er für das Erreichen des Ziels für interessant fand. Anschließend fokussierten wir uns auf die Kärtchen mit mehreren Punkten und klärten die noch offenen Fragen.
 
-
+Als Nächstes war es an der Zeit, unsere Lösungsvorstellung zu vertiefen. Wir haben uns im Team ausgetauscht, um eine Idee zu formulieren. Diese Idee haben wir zunächst ausgearbeitet und dann eine Lösung erstellt, die wir für die beste halten. Die Lösungsskizzen enthalten unser Konzept: Mit den beiden Lösungsversuchen ist es uns gelungen, die Funktion unserer Webseite intuitiv und bestmöglich darzustellen. Zum Schluss haben wir die Idee konkretisiert und uns überlegt, wie es weitergehen soll, indem wir die besten Ideen aus beiden Skizzen in einem neuen Konstrukt zusammengefasst haben.
 
 
