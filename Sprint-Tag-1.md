@@ -18,20 +18,18 @@ Durch unser Interview von unseren 2 Teammitgliedern konnten wir die HMW-Fragen a
 
 Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen, jegliche gewonnene Information zu analysieren. Dadurch konnten wir eine Diskussionsrunde durchführen und am Ende schlussfolgern, dass die Ideale Lösung eine Webseite mit dem Fokus auf einem Buchungstool für Schulungen sei, sodass Hobbygärtner und unerfahrene Menschen deren Wissen und Handlungen da durch verbessern können.
 
-
-
 # Das Langfristige Ziel
 
-Nun kommt der nächste Schritt im Fokus. So erhielt jedes Teammitglied außer der Entscheiderin einen Haftnotizzettel und schrieb darauf, was seiner Meinung nach das langfristige Ziel in zwei Jahre sein sollte. Da wurde wieder gewählt, um anzuschauen, worüber das Team als Langfristige Ziel am meisten betrachtet. Nachher hat die Entscheiderin bestimmt, welches das langfristige Ziel von denen gewonnen ist, und zwar „in 2 Jahren, mehrere Blühpflanzen ernten, In Landschaft, Haus (Garten, Balkonen), damit Bienen nicht von Hunger sterben“
+In dem Part sollten wir den Fokus auf das Langfristige Ziel setzten, so sollte jedes Teammitglied außer der Entscheiderin ein Langfristiges Ziel überlegen was innerhalb der nächsten 2 Jahre sein sollte. Anschließend fand wieder ein Voting innerhalb des Teams statt, um zu schauen was als Langfristiges Ziel betrachtet werden sollte. Durch Ihre zusätzliche Stimme hat die Entscheiderin sich mit den Langfristigen Zielen auseinander gesetzt und hat sich anschließend für den Punkt "In 2 Jahren durch eine Plattform die Möglichkeit bieten, Menschen das benötigte Wissen für das erhalten von Bienen zu fördern und durch das ernten von Blühpflanzen den Lebensraum der Bienen innerhalb Deutschland zu erweitern".
 
 # Die Frageliste des Sprints 
 
-Jetzt fokussieren wir auf das Fragenliste. So hat jeder im Team zwei pessimistische Punkten notiert, die jeweils aus eigener Sicht als größte Herausforderungen bezeichnet wären. Nachher fand eine Abstimmung statt um die 3 wichtigste Herausforderungen bzw. Sprint Fragen, die mit dem langfristigen Ziel verbunden sind, zu konkretisieren.  Die Frage des Sprints, die von der Entscheiderin gewählt wurde, ist im Fettdruck markiert :  
+Jetzt fokussieren wir auf die Fragenliste. So hat jeder im Team zwei pessimistische Punkten notiert, die jeweils aus eigener Sicht als größte Herausforderungen bezeichnet wären. Nachher fand eine Abstimmung statt um die 3 wichtigste Herausforderungen bzw. Sprint-Fragen, die mit dem langfristigen Ziel verbunden sind, zu konkretisieren. 
 
 Die Fragen sind : 
--	Wie Können Menschen mehr bewusst auf den Schutz den Bienen machen ?
--	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu Wecken?
-* **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
+-	Wie können Menschen mehr bewusst auf den Schutz den Bienen achten?
+-	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu wecken?
+-   * **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
 
 # Erstellung der Karte
 
