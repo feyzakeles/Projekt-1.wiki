@@ -29,7 +29,7 @@ Die Fragen sind :
 -	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu Wecken?
 * **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
 
-# Map
+# Erstellung der Karte
 
 Und nun liegt das Hauptaugenmerk auf den letzten, aber auch wichtigen Schritt im ersten Tag des Sprints, nämlich Erstellung der Karte (Englisch: Map).  
 
