@@ -1,6 +1,9 @@
-# Vorbereitung von Experteninterview (Wochenende)
+# Experteninterview (Wochenende)
 
-Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Wir haben uns also am Wochenende davor getroffen und begonnen, die verschiedenen Experten zu recherchieren, die wir gerne interviewen würden.  Wir wollten wissen, welche Experten aus dem Bereich "Bienen" für ein Interview in Frage kommen würden. Wir formulierten eine E-Mail und schickten sie an die verschiedenen Experten, die wir gefunden hatten. Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
+Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Wir haben uns also am Wochenende davor getroffen und begonnen, die verschiedenen Experten zu recherchieren, die wir gerne interviewen würden. Wir wollten wissen, welche Experten aus dem Bereich "Bienen" für ein Interview in Frage kommen würden. Wir formulierten eine E-Mail und schickten sie an die verschiedenen Experten. Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
+
+Deshalb haben wir uns den Lösung Ansatz gewidmet 2 Team-Mitglieder aus unserer Gruppe zu befragen die in diesem Fall das nötige Know-How besitzen um die Interview Fragen Professionell beantworten zu können. 
+Dadurch das Merve Eser im vorigen Semester sich mit Projekt 3 und der Thematik mit dem Aussterben von Bienen auseinandergesetzt hat und Walid Alghanim in seinem Umfeld Freunde hat die sich mit Imkerei beschäftigen konnten wir am Montag unser Experteninterview durchführen.
 
 # Bestimmung der Teamrollen 
 
@@ -9,7 +12,7 @@ Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und a
 
 # Experteninterview & How Might We & Voting
 
-Nach einer kurzfristigen Recherche aufs Internet konnten wir mit einem Experten (Imker) in Kontakt treten.  Zuerst haben wir ihm unser Interesse am Thema „“Bienen aussterben“ gezeigt und ihn zu einem Interview bezüglich unseres Projektes eingeladen. So nahm er gerne die Einladung entgangen und wir haben demnach einen Termin mit ihm ausgemacht. Nachher hat dat Team mit ihm getroffen und die Entscheiderin F.k hat das Gespräch mit ihm anfangs geführt.
+Nach einer kurzfristigen Recherche im Internet konnten wir mit einem Experten (Imker) in Kontakt treten.  Zuerst haben wir ihm unser Interesse am Thema „“Bienen aussterben“ gezeigt und ihn zu einem Interview bezüglich unseres Projektes eingeladen. So nahm er gerne die Einladung entgangen und wir haben demnach einen Termin mit ihm ausgemacht. Nachher hat dat Team mit ihm getroffen und die Entscheiderin F.k hat das Gespräch mit ihm anfangs geführt.
 
 Sie hat ihn ein paar Fragen gestellt unter anderem wieso sterben Bienen aus und was können wir dagegen tun, um dies zu verhindern und das Leben der Bienen aufrechtzuerhalten? Der Experte hat ausführlich auf die Fragen eingegangen und er hat unser Interesse an mehreren Punkten geweckt. Währenddessen hat jedes Teammitglied seine eigenen Notizen in positive HMW-Fragen umgewandelt. (vgl.Miro board). Dadurch wurde das Problem konkreter festgestellt über das Aussterben der Bienen.
 
