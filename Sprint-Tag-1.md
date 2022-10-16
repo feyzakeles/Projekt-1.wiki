@@ -24,14 +24,12 @@ In dem Part sollten wir den Fokus auf das Langfristige Ziel setzten, so sollte j
 
 # Die Frageliste des Sprints 
 
-Wir haben uns in diesem Part auf die Frageliste Fokussiert. So hat jeder im Team 2 Punkte notiert, die jeweils aus eigener 
+Wir haben uns in diesem Part auf die Frageliste Fokussiert. So hat jeder im Team 2 Punkte notiert, die jeweils aus eigener Sicht als größte Herausforderungen dargestellt wird. Dadurch haben wir nach 15 Minuten eine Abstimmung durchgeführt die uns die 3 Wichtigsten Herausforderungen bzw. Sprint-Fragen aufzeigt. 
 
-Jetzt fokussieren wir auf die Fragenliste. So hat jeder im Team zwei pessimistische Punkten notiert, die jeweils aus eigener Sicht als größte Herausforderungen bezeichnet wären. Nachher fand eine Abstimmung statt um die 3 wichtigste Herausforderungen bzw. Sprint-Fragen, die mit dem langfristigen Ziel verbunden sind, zu konkretisieren. 
-
-Die Fragen sind : 
+Die Fragen sind: 
 -	Wie können Menschen mehr bewusst auf den Schutz den Bienen achten?
 -	Wie schaffen wir das Interesse der Menschen bezüglich der Lebenshaltung von Bienen zu wecken?
--    **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen ?**
+-    **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen?**
 
 # Erstellung der Karte
 
