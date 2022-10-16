@@ -2,7 +2,6 @@ Im Rahmen des Moduls Projekt 1- Vision und Konzept der Spezialisierung Human Com
 
 
 Im Rahmen dieses Projekts sollen die Gründe für das Massensterben der Bienen sowie Lösungsansätze untersucht werden. Einerseits geht es darum, das Interesse der Menschen an den Bienen zu wecken, denn ohne sie würden wir nicht existieren. 
-
 Außerdem liegt der Fokus darin, eine Plattform anzubieten, um Menschen durch Schulungen die Informationen zu den verschiedenen Bienenarten und deren Pflege mit einem Buchungstool für Imkerei näherzubringen.
 
 Während der Sprinttage wurden verschiedene Methoden wie z.B. Sprint Questions, Long Term Goals sowie Map eingesetzt, um den aktuellen Stand und die Ideen zum Thema darzustellen und erste Lösungsansätze zu skizzieren.
