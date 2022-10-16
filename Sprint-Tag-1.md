@@ -18,7 +18,7 @@ Durch unser Interview von unseren 2 Teammitgliedern konnten wir die HMW-Fragen a
 
 Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen, jegliche gewonnene Information zu analysieren. Dadurch konnten wir eine Diskussionsrunde durchführen und am Ende schlussfolgern, dass die Ideale Lösung eine Webseite mit dem Fokus auf einem Buchungstool für Schulungen sei, sodass Hobbygärtner und unerfahrene Menschen deren Wissen und Handlungen da durch verbessern können.
 
-# Das Langfristige Ziel
+# Long Term Goal 
 
 In dem Part sollten wir den Fokus auf das Langfristige Ziel setzten, so sollte jedes Teammitglied außer der Entscheiderin ein Langfristiges Ziel überlegen was innerhalb der nächsten 2 Jahre sein sollte. Anschließend fand wieder ein Voting innerhalb des Teams statt, um zu schauen was als Langfristiges Ziel betrachtet werden sollte. Durch Ihre zusätzliche Stimme hat die Entscheiderin sich mit den Langfristigen Zielen auseinander gesetzt und hat sich anschließend für den Punkt "In 2 Jahren durch eine Plattform die Möglichkeit bieten, Menschen das benötigte Wissen für das erhalten von Bienen zu fördern und durch das ernten von Blühpflanzen den Lebensraum der Bienen innerhalb Deutschland zu erweitern".
 
