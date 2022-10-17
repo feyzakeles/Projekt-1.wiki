@@ -15,4 +15,21 @@ Die Konzepte wurden dann noch einmal in Form von Crazy 8s vorgestellt. Jeder Tei
 
 Als Nächstes war es an der Zeit, unsere Lösungsvorstellung zu vertiefen. Wir haben uns im Team ausgetauscht, um eine Idee zu formulieren. Diese Idee haben wir zunächst ausgearbeitet und dann eine Lösung erstellt, die wir für die beste halten. Die Lösungsskizzen enthalten unser Konzept: Mit den beiden Lösungsversuchen ist es uns gelungen, die Funktion unserer Webseite intuitiv und bestmöglich darzustellen. Zum Schluss haben wir die Idee konkretisiert und uns überlegt, wie es weitergehen soll, indem wir die besten Ideen aus beiden Skizzen in einem neuen Konstrukt zusammengefasst haben.
 
+# Heap Map vote
+
+Nachdem wir die acht Lösungsskizzen nebeneinander aufgestellt haben, haben wir uns ca. 25 Minuten Zeit genommen, um jeweils die besten und interessantesten Lösungsideen aus dem Sketching zu punktieren.
+
+Bild .....
+
+# Speed Critique
+Danach haben wir die für uns größten Ideen von jedem Konzept zusammengefasst. Wir versammelten uns und gingen herum, und unser Moderator fasste jedes Konzept für das Team zusammen, wobei er sich kurz und knapp auf die Ideen konzentrierte, an denen das Team durch Punkte sein Interesse bekundet hatte. Währenddessen wurde eine Person aus dem Team von ihm dazu bestimmt, sich Notizen zu den Hauptideen jedes Konzepts zu machen.
+
+Bild.....
+
+# Straw Poll Vote
+Anschließend sollte jedes Teammitglied aus den Lösungsskizzen ein Konzept auswählen, das sich für den Prototyp eignen würde. Da wir ein fünfköpfiges Team sind und nur zwei dieser Konzepte gewählt wurden, beschlossen wir im Plenum, diese beiden besten Konzepte in einer neuen Skizze zu kombinieren. 
+Ergänzung.....
+
+Bild ....
+
 
