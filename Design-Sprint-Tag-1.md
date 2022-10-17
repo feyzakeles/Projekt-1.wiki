@@ -38,9 +38,13 @@ Die Fragen sind:
 ![Sprint_Question](https://user-images.githubusercontent.com/92949283/196039374-289fb617-ac08-4bbb-8b1d-f7c9a9b4c161.jpeg)
 
 
-# Erstellung der Map ( wird noch ergänzt)
+# Erstellung der Map 
+Nach der Auswahl der drei Sprint-Fragen, auf die wir uns fokussieren werden, haben wir direkt mit der Entwürfe der Map begonnen. Diese Map zeigt die verschiedenen Berührungspunkte und muss nicht sehr detailliert sein, da sie einfach dabei hilft, einen Bereich für den Sprint der User auszuwählen, auf den man sich konzentrieren sollte.
 
 ![Map](https://user-images.githubusercontent.com/92949283/196133042-9ae1e11e-b225-4d4e-852b-372147a84844.jpeg)
+
+Diese Map zeichnet die Nutzererfahrung Schritt für Schritt auf, während sie mit dem von uns entwickelten System interagiert. 
+Als Stakeholder haben wir die Nutzer, die unsere Zielgruppe gehört. Diese Nutzergruppe umfasst die verschiedenen Personen, die sich für die Methoden zum Überleben der Bienen interessieren oder begeistern. Außerdem gibt es auch alle Imker, Lehrer oder Experten, die sich für die Welt der Bienen begeistern und ihr Wissen mit anderen teilen möchten, die keine oder nur sehr wenig Kenntnisse auf diesem Fachgebiet haben. Und schließlich das "Wir", das sich auf uns als das Unternehmen bezieht, das dieser Produkte auf dem Markt anbieten will.
 
 
 > Nachdem die Gruppen die Map entworfen hatten, versammelten sie sich im Startraum und jeder Gruppenleiter stellte kurz vor, was im Laufe des Tages erarbeitet wurde. Am Ende dieser Phase erläuterte der Leiter die Ziele für den nächsten Tag und ermutigte uns, vor dem Beginn des morgigen Sprinttages zu recherchieren, damit wir mit dem Teil "Lightning Demos" nicht überschreiten.
