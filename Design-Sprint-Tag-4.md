@@ -1,5 +1,9 @@
-Für das Prototyping wurde das Programm Figma benutzt. Die wichtigsten Hauptseiten sind folgende: Startseite, Kalender und Schulung.
-Auf der Startseite kann man Bilder im Slideshow sehen und darunter werden die aktuelle News angezeigt. 
+Für die Umsetzung des Prototypen hat sich die Gruppe für das Programm Figma entschieden, da die Gruppenmitglieder Merve Eser Feyza Keles und Danyal Rafiei Samany sich damit durch deren Bachelorstudiengang Medieninformatik und durch die Anwendung des Programmes bei der Arbeit auskennen.
+
+Der Fokus liegt hier auf die wichtigsten Hauptseiten, die wie Folgt genannt werden:
+Startseite, Registrierung, Schulung, Kalender, Bienenarten.
+Als User hat man bei der ersten Betrachtung der Seite die Möglichkeit durch das benutzen des Sliders Aktuelle Bilder & Informationen zu bestimmten Ereignissen zu begutachten. 
+
 
 <img width="500" alt="Screen1" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/screen1.png"><br>
 Nach der Startseite kann zum Kalender gewechselt werden, wo eine Übersicht aller bevorstehende Termine der Schulungen angezeigt werden.
