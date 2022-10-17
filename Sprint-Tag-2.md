@@ -20,7 +20,7 @@ Hier sind die Handlungsschritte bzw. das ideales Flow:
 -	Die Veranstaltung wurde hinzugefügt.
 -	Der Admin kann weiterhin alle anderen Bereichen auf der Seiten
 
-## Alle gezeichnete User Test Flow
+## Alle vom Team gezeichneten User Test Flow
 ![User Test Flow](https://github.com/feyzakeles/Projekt-1/blob/main/images/userTestFlow.png)
 
 ## Aufgesuchtes bzw. Ideales Test Flow
