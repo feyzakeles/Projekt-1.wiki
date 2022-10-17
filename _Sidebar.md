@@ -1,4 +1,4 @@
-# Abgaben
+# Projekdokumentation
 * [Einleitung](https://github.com/feyzakeles/Projekt-1/wiki/Einleitung)
 ## Design Sprint
 * [Sprint Tag 1](https://github.com/feyzakeles/Projekt-1/wiki/Design-Sprint-Tag-1)
