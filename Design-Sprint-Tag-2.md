@@ -7,7 +7,7 @@ Zunächst hat sich das Team die unterschiedlichen Ideen und Links zu Webseiten s
 
 ![Lightning Demo](https://user-images.githubusercontent.com/92949283/196044099-e43103d2-8d40-4dea-af9d-8504fe4e493d.jpeg)
 
-Nach einer kurzen Pause begannen wir, über die Ideen abzustimmen, die uns am besten erschienen, allerdings, ohne dass jeder Teilnehmer seine Ideen zunächst in Form einer Crasy 8 skizziert hatte. Glücklicherweise erklärte uns der Leiter noch einmal, wie es weitergehen sollte.
+Nach einer kurzen Pause begannen wir, über die Ideen abzustimmen, die uns am besten erschienen, allerdings, ohne dass jeder Teilnehmer seine Ideen zunächst in Form einer Crasy 8 skizziert hatte. Glücklicherweise erklärte uns der Leiter noch einmal, wie es weitergehen sollte. Dadurch konnten wir uns wieder als Team sammeln und unser vorgehen, neu bestimmen.
 
 ![Crasy 8](https://user-images.githubusercontent.com/92949283/196044225-d0d64062-83ba-4997-ad8e-1e2b3f436d43.jpeg)
 
@@ -16,20 +16,10 @@ Die Konzepte wurden dann noch einmal in Form von Crazy 8s vorgestellt. Jeder Tei
 Als Nächstes war es an der Zeit, unsere Lösungsvorstellung zu vertiefen. Wir haben uns im Team ausgetauscht, um eine Idee zu formulieren. Diese Idee haben wir zunächst ausgearbeitet und dann eine Lösung erstellt, die wir für die beste halten. Die Lösungsskizzen enthalten unser Konzept: Mit den beiden Lösungsversuchen ist es uns gelungen, die Funktion unserer Webseite intuitiv und bestmöglich darzustellen. Zum Schluss haben wir die Idee konkretisiert und uns überlegt, wie es weitergehen soll, indem wir die besten Ideen aus beiden Skizzen in einem neuen Konstrukt zusammengefasst haben.
 
 # Heap Map vote
-
-Nachdem wir die acht Lösungsskizzen nebeneinander aufgestellt haben, haben wir uns ca. 25 Minuten Zeit genommen, um jeweils die besten und interessantesten Lösungsideen aus dem Sketching zu punktieren.
-
-Bild .....
+Die Lösungsskizzen wurden nach der Fertigstellung neben einander aufgestellt, wo wir uns als Team dann ca. 25 min Zeit genommen hatten, um jeweils die besten und interessantesten Lösungsideen aus dem Sketching zu punktieren.
 
 # Speed Critique
-Danach haben wir die für uns größten Ideen von jedem Konzept zusammengefasst. Wir versammelten uns und gingen herum, und unser Moderator fasste jedes Konzept für das Team zusammen, wobei er sich kurz und knapp auf die Ideen konzentrierte, an denen das Team durch Punkte sein Interesse bekundet hatte. Währenddessen wurde eine Person aus dem Team von ihm dazu bestimmt, sich Notizen zu den Hauptideen jedes Konzepts zu machen.
-
-Bild.....
+Danach hat das Team die größten Ideen von jedem Konzept zusammengefasst. Wir versammelten uns und gingen herum, und unser Moderator fasste jedes Konzept für das Team zusammen, wobei er sich kurz und knapp auf die Ideen konzentrierte, an denen das Team durch Punkte sein Interesse bekundet hatte. Währenddessen wurde eine Person aus dem Team von ihm dazu bestimmt, sich Notizen zu den Hauptideen jedes Konzepts zu machen.
 
 # Straw Poll Vote
 Anschließend sollte jedes Teammitglied aus den Lösungsskizzen ein Konzept auswählen, das sich für den Prototyp eignen würde. Da wir ein fünfköpfiges Team sind und nur zwei dieser Konzepte gewählt wurden, beschlossen wir im Plenum, diese beiden besten Konzepte in einer neuen Skizze zu kombinieren. 
-Ergänzung.....
-
-Bild ....
-
-
