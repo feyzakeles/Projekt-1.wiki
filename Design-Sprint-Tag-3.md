@@ -29,3 +29,5 @@ Hier sind die Handlungsschritte bzw. das ideales Flow:
 ## Storyboard
 Nach dem Entwurf der User-Test-Flow-Matrix wurden die spezifizierten Elemente in ein Storyboard übertragen. Das Storyboard zeigt den Inhalt der endgültigen Lösungsskizze, die in einem User Test Flow vorbereitet wurde, um den Prozess zu veranschaulichen. Das Storyboard wurde basierend auf den Sprintzielen, HMW-Fragen, der Lightning Demo und der Crazy-Eights-Methode entwickelt.
 ![Storyboard](https://github.com/feyzakeles/Projekt-1/blob/main/images/storyboard.png)
+
+Storyboards helfen nicht nur bei der Visualisierung konzeptioneller Ideen, sondern dienen auch als Grundlage für das Prototyping. Am nächsten Tag wurde aus dem Storyboard ein Prototyp entwickelt.
