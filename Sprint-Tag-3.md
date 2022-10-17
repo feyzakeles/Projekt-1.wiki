@@ -25,3 +25,6 @@ Hier sind die Handlungsschritte bzw. das ideales Flow:
 
 ## Aufgesuchtes bzw. Ideales Test Flow
 ![Ideales Test FLow](https://github.com/feyzakeles/Projekt-1/blob/main/images/gewonenesFlow.png)
+
+## Storyboard
+Nach dem Entwurf der User-Test-Flow-Matrix wurden die spezifizierten Elemente in ein Storyboard übertragen. Das Storyboard zeigt den Inhalt der endgültigen Lösungsskizze, die in einem User Test Flow vorbereitet wurde, um den Prozess zu veranschaulichen. Das Storyboard wurde basierend auf den Sprintzielen, HMW-Fragen, der Lightning Demo und der Crazy-Eights-Methode entwickelt.
