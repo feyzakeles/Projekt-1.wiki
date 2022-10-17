@@ -40,6 +40,7 @@ Die Fragen sind:
 
 # Erstellung der Map ( wird noch ergänzt)
 
-Neuer Text....... nach dem Map AKtualisiert wurde
+![Map](https://user-images.githubusercontent.com/92949283/196133042-9ae1e11e-b225-4d4e-852b-372147a84844.jpeg)
+
 
 > Nachdem die Gruppen die Map entworfen hatten, versammelten sie sich im Startraum und jeder Gruppenleiter stellte kurz vor, was im Laufe des Tages erarbeitet wurde. Am Ende dieser Phase erläuterte der Leiter die Ziele für den nächsten Tag und ermutigte uns, vor dem Beginn des morgigen Sprinttages zu recherchieren, damit wir mit dem Teil "Lightning Demos" nicht überschreiten.
