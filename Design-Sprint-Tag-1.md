@@ -1,20 +1,22 @@
 # Experteninterview (Wochenende)
 
-Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Wir haben uns also am Wochenende davor getroffen und begonnen, die verschiedenen Experten zu recherchieren, die wir gerne interviewen würden. Wir wollten wissen, welche Experten aus dem Bereich "Bienen" für ein Interview in Frage kommen würden. Wir formulierten eine E-Mail und schickten sie an die verschiedenen Experten. Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
+Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Das Team hat sich dazu entschlossen, das Wochenende vor den Design Sprints zu treffen um die verschiedenen Experten zu recherchieren. Das Team strebte an den Fokus auf bestimmte Experten zu legen die relevant für ein Interview sind. Der Fokus hier lag auf Imker die wir mit einer angefertigten E-Mail benachrichtigten. 
+Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
 
-Deshalb haben wir uns den Lösung Ansatz gewidmet 2 Team-Mitglieder aus unserer Gruppe zu befragen die in diesem Fall das nötige Know-How besitzen um die Interview Fragen Professionell beantworten zu können. 
+Deshalb hat sich das Team den Lösung Ansatz gewidmet 2 Team-Mitglieder aus unserer Gruppe zu befragen die in diesem Fall das nötige Know-How besitzen um die Interview Fragen Professionell beantworten zu können. 
 Dadurch das Merve Eser im vorigen Semester sich mit Projekt 3 und der Thematik mit dem Aussterben von Bienen auseinandergesetzt hat und Walid Alghanim in seinem Umfeld Freunde hat die sich mit Imkerei beschäftigen konnten wir am Montag unser Experteninterview durchführen.
 
-Dennoch haben wir uns dafür entschieden für das Projekt 1 einen Experten heran zu holen.
+Dennoch hat sich das Team mit einer Abstimmung dafür entschieden für das Projekt 1 einen Experten heran zu holen.
 Wir haben uns Per Email mit Ihm verständigt und sind dabei ein Termin mit Ihm zu vereinbaren für die nächsten Wochen.
 
 # Bestimmung der Teamrollen 
 
-Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen kann bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung des ganzen Team entschieden, dass Danyal Rafiei Samany der Moderator und Feyza Keles die Entscheiderin sind. Somit wurden die Teamrollen zugeordnet.
+Unser Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen kann bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung des ganzen Team entschieden, dass Danyal Rafiei Samany der Moderator und Feyza Keles die Entscheiderin sind. 
+Somit wurden die Teamrollen zugeordnet.
 
 # How Might We & Voting
 
-Durch unser Interview von unseren 2 Teammitgliedern konnten wir die HMW-Fragen ableiten und zu einem gewonnen Konzept einordnen. Wir entschieden uns dafür, eine Webseite zu erstellen, die den Fokus auf das Buchen von Schulungen für Imkerei bereitstellen soll.
+Durch unser Interview von unseren 2 Teammitgliedern, war es möglich die HMW-Fragen ab zu leiten und zu einem gewonnen Konzept einzuordnen. Wir entschieden uns dafür, eine Webseite zu erstellen, die den Fokus auf das Buchen von Schulungen für Imkerei bereitstellen soll.
 
 Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen, jegliche gewonnene Information zu analysieren. Dadurch konnten wir eine Diskussionsrunde durchführen und am Ende schlussfolgern, dass die Ideale Lösung eine Webseite mit dem Fokus auf einem Buchungstool für Schulungen sei, sodass Hobbygärtner und unerfahrene Menschen deren Wissen und Handlungen da durch verbessern können.
 
@@ -28,7 +30,7 @@ In dem Part sollten wir den Fokus auf das Langfristige Ziel setzten, so sollte j
 
 # Die Frageliste des Sprints 
 
-Wir haben uns in diesem Part auf die Frageliste Fokussiert. So hat jeder im Team 2 Punkte notiert, die jeweils aus eigener Sicht als größte Herausforderungen dargestellt wird. Dadurch haben wir nach 15 Minuten eine Abstimmung durchgeführt die uns die 3 Wichtigsten Herausforderungen bzw. Sprint-Fragen aufzeigt. 
+Bei der Frageliste hat sich das Team den Fokus gesetzt, so dass jeder in Team 2 Punkte notierte die jeweils aus eigener Sicht als größte Herausforderung dargestellt werden sollte. Dadurch haben wir nach 15 Minuten eine Abstimmung durchgeführt die uns die 3 Wichtigsten Herausforderungen bzw. Sprint-Fragen aufzeigt. 
 
 Die Fragen sind: 
 -	Wie können Menschen mehr bewusst auf den Schutz den Bienen achten?
