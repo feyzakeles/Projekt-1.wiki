@@ -13,8 +13,7 @@ Wir haben uns per E-Mail mit Ihm verständigt und sind dabei ein Termin mit Ihm 
 
 # Bestimmung der Teamrollen 
 
-Das Team besteht aus Fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen kann bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung des ganzen Team entschieden, dass Danyal Rafiei Samany der Moderator und Feyza Keles die Entscheiderin sind. 
-Somit wurden die Teamrollen zugeordnet.
+Das Team besteht aus fünf Mitglieder. Damit das Projekt ordnungsgemäß und angemessen verlaufen kann bzw. dass wir an die Regeln des Design Sprints 2.0 halten, haben wir uns nach Abstimmung innerhalb des Teams entschieden, dass Danyal Rafiei Samany der Moderator und Feyza Keles die Entscheiderin sind. Somit wurden die Teamrollen zugeordnet.
 
 # How Might We & Voting
 
