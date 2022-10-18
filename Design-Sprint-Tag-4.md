@@ -3,7 +3,7 @@ Für die Umsetzung des Prototypen hat sich die Gruppe für das Programm Figma en
 Der Fokus liegt hier auf die wichtigsten Hauptseiten, die wie folgt genannt werden:
 Startseite, Registrierung, Schulung, Kalender, Bienenarten.
 Als User hat man bei der ersten Betrachtung der Seite die Möglichkeit, durch das Benutzen des Sliders aktuelle Bilder & Informationen zu bestimmten Ereignissen zu begutachten. 
-Der User hat die Möglichkeit, durch die Navigationsleiste auf der Linken Seite die nächsten Seiten aufzurufen, die ihn ansprechen. Dazu hat er auch die Möglichkeit die Buttons unterhalb des Sliders für die Navigation zu benutzen.
+Der User hat die Möglichkeit, durch die Navigationsleiste auf der Linken Seite die nächsten Seiten aufzurufen, die ihn ansprechen. Dazu hat er auch die Möglichkeit, die Buttons unterhalb des Sliders für die Navigation zu benutzen.
 
 <img width="500" alt="Screen1" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/s1.png"><br>
 Nach dem man die Startseite begutachtet hat kann man den Fokus beispielsweise als User auf den Kalender legen. Da hat man die Übersicht verschiedener Schulungstermine in dem Angezeigten Monat zur Verfügung. 
