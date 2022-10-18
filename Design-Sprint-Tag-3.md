@@ -12,22 +12,23 @@ Letztendlich hat sich ein ideales Flow von 8 Handlungsschritte ergeben, das man 
 Zusammenfassend stellte das Finale Ergebnis, das Storyboard dar. Welches essentielle Reihenfolgen der Aktionsschritte, die man von Aufrufen der Webseite bis zu der Betätigung der Buchung benötigt.
 
 Hier sind die Handlungsschritte bzw. das ideales Flow:
--	Webseite aufrufen
--	Admin Ansicht wird angezeigt
--	Admin navigiert zu Veranstaltungen (Er hat die Möglichkeit, die zu bearbeiten, löschen, hinzufügen…)
--	Admin wählt eine Schulung aus und bearbeitet diese (Datum ändern)
--	Admin speichert die Bearbeitung
--	Admin navigiert zur Option "Hinzufügen" und fügt eine neue Veranstaltung (Kurs) hinzu und bestätigt mit dem Button "Speichern"
--	Die Veranstaltung wurde hinzugefügt.
--	Der Admin kann weiterhin alle anderen Bereichen auf der Seiten
+-	Aufruf der Webseite durch den Benutzer.
+-	Die Registrierung oder das Einlogen in der Webseite.
+-	Das Level des Kurses auswählen.
+-	Die gewünschten Termine aussuchen über den Kalender.
+-	Für die passende Schulung sich anmelden.
+-	Den ausgewählten Kurs zum Warenkorb hinzufügen.
+-	Die Zahlungsart bestimmen und die Zahlungsinformationen eingeben.
+-	Den Termin bestätigen und alle benötigten Informationen werden angezeigt.
 
 ## Alle vom Team gezeichneten User Test Flow
 ![User Test Flow](https://github.com/feyzakeles/Projekt-1/blob/main/images/userTestFlow.png)
 
-## Aufgesuchtes bzw. Ideales Test Flow
-![Ideales Test FLow](https://github.com/feyzakeles/Projekt-1/blob/main/images/gewonenesFlow.png)
+## das aufgesuchte bzw. ideale User Test Flow
+![das ideales User Test FLow](https://github.com/feyzakeles/Projekt-1/blob/main/images/dasIdealesUserTestFLow.png)
 
-## Storyboard
+
+# Storyboard
 Nach dem Entwurf der User-Test-Flow-Matrix wurden die spezifizierten Elemente in ein Storyboard übertragen. Das Storyboard zeigt den Inhalt der endgültigen Lösungsskizze, die in einem User Test Flow vorbereitet wurde, um den Prozess zu veranschaulichen. Das Storyboard wurde basierend auf den Sprintzielen, HMW-Fragen, der Lightning Demo und der Crazy-Eights-Methode entwickelt.
 ![Storyboard](https://github.com/feyzakeles/Projekt-1/blob/main/images/storyboard.png)
 
