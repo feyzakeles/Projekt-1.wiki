@@ -9,7 +9,7 @@ Dadurch das Merve Eser im vorigen Semester sich mit Projekt 3 und der Thematik m
 <img width="700" alt="Antwort-Interviews.png" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Antwort-Interviews.png"><br>
 
 Dennoch hat sich das Team mit einer Abstimmung dafür entschieden für das Projekt 1 einen Experten heran zu holen.
-Wir haben uns per E-mail mit Ihm verständigt und sind dabei ein Termin mit Ihm zu vereinbaren für die nächsten Wochen.
+Wir haben uns per E-Mail mit Ihm verständigt und sind dabei ein Termin mit Ihm zu vereinbaren für die nächsten Wochen.
 
 # Bestimmung der Teamrollen 
 
