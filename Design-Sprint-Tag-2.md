@@ -5,11 +5,12 @@ Das Lightning Demo ist eine organisierte Gruppensitzung zum Sammeln von Ideen un
 
 Zunächst hat sich das Team die unterschiedlichen Ideen und Links zu Webseiten sowie Papers, welche sich aus unseren jeweiligen Rechercheergebnissen ergaben, einzeln auf kleine Kartei geschrieben. Viele Materialien über Imker und die Ursachen des weltweiten Massensterbens der Bienen wurden präsentiert. Nach diesem Zeitraum, in dem die Ideen aufgeschrieben wurden, stellte jeder von uns seine Ideen vor und während der Präsentation machte sich ein Gruppenmitglied Notizen über das, was gesagt wurde. 
 
-![Lightning Demo](https://user-images.githubusercontent.com/92949283/196044099-e43103d2-8d40-4dea-af9d-8504fe4e493d.jpeg)
+<img width="700" alt="Lightning Demo.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Lightning%20Demo.jpeg"><br>
 
 Nach einer kurzen Pause begannen wir, über die Ideen abzustimmen, die uns am besten erschienen, allerdings, ohne dass jeder Teilnehmer seine Ideen zunächst in Form einer Crasy 8 skizziert hatte. Glücklicherweise erklärte uns der Leiter noch einmal, wie es weitergehen sollte. Dadurch konnten wir uns wieder als Team sammeln und unser vorgehen, neu bestimmen.
 
-![Crasy 8](https://github.com/feyzakeles/Projekt-1/blob/main/images/crazy_8s.png)
+<img width="900" alt="crazy8New.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/crazy8New.jpeg"><br>
+
 
 Die Konzepte wurden dann noch einmal in Form von Crazy 8s vorgestellt. Jeder Teilnehmer erklärte vor der Gruppe seine verschiedenen Entwürfe und während der Erklärungen führte ein Teilnehmer das Protokoll durch. Daraufhin hatten wir einige Minuten Zeit, in denen jeder über die Ideen abstimmen konnte, die er für das Erreichen des Ziels für interessant fand. Anschließend fokussierten wir uns auf die Kärtchen mit mehreren Punkten und klärten die noch offenen Fragen.
 
