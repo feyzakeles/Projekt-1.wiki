@@ -9,7 +9,7 @@ Zunächst hat sich das Team die unterschiedlichen Ideen und Links zu Webseiten s
 
 Nach einer kurzen Pause begannen wir, über die Ideen abzustimmen, die uns am besten erschienen, allerdings, ohne dass jeder Teilnehmer seine Ideen zunächst in Form einer Crasy 8 skizziert hatte. Glücklicherweise erklärte uns der Leiter noch einmal, wie es weitergehen sollte. Dadurch konnten wir uns wieder als Team sammeln und unser vorgehen, neu bestimmen.
 
-![Crasy 8](https://github.com/feyzakeles/Projekt-1/blob/main/images/crazy8s.png)
+![Crasy 8](https://github.com/feyzakeles/Projekt-1/blob/main/images/crazy_8s.png)
 
 Die Konzepte wurden dann noch einmal in Form von Crazy 8s vorgestellt. Jeder Teilnehmer erklärte vor der Gruppe seine verschiedenen Entwürfe und während der Erklärungen führte ein Teilnehmer das Protokoll durch. Daraufhin hatten wir einige Minuten Zeit, in denen jeder über die Ideen abstimmen konnte, die er für das Erreichen des Ziels für interessant fand. Anschließend fokussierten wir uns auf die Kärtchen mit mehreren Punkten und klärten die noch offenen Fragen.
 
