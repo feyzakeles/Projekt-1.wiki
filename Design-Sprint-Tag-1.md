@@ -21,7 +21,7 @@ Durch unser Interview von unseren 2 Teammitgliedern, war es möglich die HMW-Fra
 Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen, jegliche gewonnene Information zu analysieren. Dadurch konnten wir eine Diskussionsrunde durchführen und am Ende schlussfolgern, dass die Ideale Lösung eine Webseite mit dem Fokus auf einem Buchungstool für Schulungen sei, sodass Hobbygärtner und unerfahrene Menschen deren Wissen und Handlungen da durch verbessern können.
 
 
-<img width="500" alt="HMW.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/HMW.jpeg"><br>
+<img width="700" alt="HMW.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/HMW.jpeg"><br>
 
 
 # Long Term Goal 
@@ -29,7 +29,7 @@ Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen
 In dem Part sollten wir den Fokus auf das Langfristige Ziel setzten, so sollte jedes Teammitglied außer der Entscheiderin ein Langfristiges Ziel überlegen was innerhalb der nächsten 2 Jahre sein sollte. Anschließend fand wieder ein Voting innerhalb des Teams statt, um zu schauen was als Langfristiges Ziel betrachtet werden sollte. Durch Ihre zusätzliche Stimme hat die Entscheiderin sich mit den Langfristigen Zielen auseinander gesetzt und hat sich anschließend für den Punkt "In 2 Jahren durch eine Plattform die Möglichkeit bieten, Menschen das benötigte Wissen für das erhalten von Bienen zu fördern und durch das ernten von Blühpflanzen den Lebensraum der Bienen innerhalb Deutschland zu erweitern".
 
 
-<img width="500" alt="Long Term Goal.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Long%20Term%20Goal.jpeg"><br>
+<img width="700" alt="Long Term Goal.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Long%20Term%20Goal.jpeg"><br>
 
 
 
@@ -43,13 +43,13 @@ Die Fragen sind:
 -    **Wie Können Imker ihr Wissen über Bienen leicht und zentral teilen?**
 
 
-<img width="500" alt="Sprint_Question.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Sprint_Question.jpeg"><br>
+<img width="700" alt="Sprint_Question.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Sprint_Question.jpeg"><br>
 
 
 # Erstellung der Map 
 Nach der Auswahl der drei Sprint-Fragen, auf die wir uns fokussieren werden, haben wir direkt mit der Entwürfe der Map begonnen. Diese Map zeigt die verschiedenen Berührungspunkte und muss nicht sehr detailliert sein, da sie einfach dabei hilft, einen Bereich für den Sprint der User auszuwählen, auf den man sich konzentrieren sollte.
 
-<img width="500" alt="Map.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Map.jpeg"><br>
+<img width="700" alt="Map.jpeg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Map.jpeg"><br>
 
 Diese Map zeichnet die Nutzererfahrung Schritt für Schritt auf, während sie mit dem von uns entwickelten System interagiert. 
 Als Stakeholder haben wir die Nutzer, die unsere Zielgruppe gehört. Diese Nutzergruppe umfasst die verschiedenen Personen, die sich für die Methoden zum Überleben der Bienen interessieren oder begeistern. Außerdem gibt es auch alle Imker, Lehrer oder Experten, die sich für die Welt der Bienen begeistern und ihr Wissen mit anderen teilen möchten, die keine oder nur sehr wenig Kenntnisse auf diesem Fachgebiet haben. Und schließlich das "Wir", das sich auf uns als das Unternehmen bezieht, das dieser Produkte auf dem Markt anbieten will.
