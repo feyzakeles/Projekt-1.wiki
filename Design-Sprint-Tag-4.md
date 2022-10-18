@@ -6,10 +6,10 @@ Als User hat man bei der ersten Betrachtung der Seite die Möglichkeit, durch da
 Der User hat die Möglichkeit, durch die Navigationsleiste auf der Linken Seite die nächsten Seiten aufzurufen, die ihn ansprechen. Dazu hat er auch die Möglichkeit, die Buttons unterhalb des Sliders für die Navigation zu benutzen.
 
 <img width="500" alt="Screen1" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/s1.png"><br>
-Nach dem man die Startseite begutachtet hat kann man den Fokus beispielsweise als User auf den Kalender legen. Da hat man die Übersicht verschiedener Schulungstermine in dem Angezeigten Monat zur Verfügung. 
+Nachdem man die Startseite begutachtet hat, kann man den Fokus beispielsweise als User auf den Kalender legen. Da hat man die Übersicht verschiedener Schulungstermine in dem angezeigten Monat zur Verfügung.
 
-Nach dem man die Startseite begutachtet hat, kann man den Fokus als nächstes auf den Kalender ziehen. Dort findet man die Übersicht aller bevorstehenden Schulungstermine die in dem Monat statt findet. Durch die Filterfunktion kann man erkennen, dass "Anfänger" ausgewählt wurde. Dadurch erscheinen die Schulungen, die für die Kategorie Anfänger bestimmt sind. Jedoch ist dies nur möglich, wenn man sich als User für die Webseite Registriert bzw. Anmeldet.
-Dadurch wollen wir den User eine besser Übersicht von Schulungen und dessen Termine anbieten. 
+Nachdem man die Startseite begutachtet hat, kann man den Fokus als Nächstes auf den Kalender ziehen. Dort findet man die Übersicht aller bevorstehenden Schulungstermine, die in dem Monat stattfindet. Durch die Filterfunktion kann man erkennen, dass "Anfänger" ausgewählt wurde. Dadurch erscheinen die Schulungen, die für die Kategorie Anfänger bestimmt sind. Jedoch ist dies nur möglich, wenn man sich als User für die Webseite registriert bzw. Anmeldet. Dadurch wollen wir den User eine besser Übersicht von Schulungen und dessen Termine anbieten.
+ 
 <img width="500" alt="Screen2" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/s2.png"><br>
 
 
