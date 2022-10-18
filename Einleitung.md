@@ -6,4 +6,6 @@ Außerdem liegt der Fokus darin, eine Plattform anzubieten, um Menschen durch Sc
 
 Während der Sprinttage wurden verschiedene Methoden wie z.B. Sprint Questions, Long Term Goals sowie Map eingesetzt, um den aktuellen Stand und die Ideen zum Thema darzustellen und erste Lösungsansätze zu skizzieren.
 
-![Nutzungsproblem](https://github.com/feyzakeles/Projekt-1/blob/main/images/Problem.jpeg)
+<img width="500" alt="Screen1" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/s1.png"><br>
+<img width="500" alt="Nutzungsproblem" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/s1.png"><br>
+
