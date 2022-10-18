@@ -24,7 +24,7 @@ Hier sind die Handlungsschritte bzw. das ideales Flow:
 ## Alle vom Team gezeichneten User Test Flow
 ![User Test Flow](https://github.com/feyzakeles/Projekt-1/blob/main/images/userTestFlow.png)
 
-## das aufgesuchte bzw. ideale User Test Flow
+## Das aufgesuchte bzw. ideale User Test Flow
 ![das ideales User Test FLow](https://github.com/feyzakeles/Projekt-1/blob/main/images/dasIdealesUserTestFLow.png)
 
 
