@@ -6,5 +6,3 @@ Außerdem liegt der Fokus darin, eine Plattform anzubieten, um Menschen durch Sc
 
 Während der Sprinttage wurden verschiedene Methoden wie z.B. Sprint Questions, Long Term Goals sowie Map eingesetzt, um den aktuellen Stand und die Ideen zum Thema darzustellen und erste Lösungsansätze zu skizzieren.
 
-
-![Problem](https://user-images.githubusercontent.com/92949283/196381122-b8a2e1e3-5b59-470a-9d3c-67700aff6b70.jpeg)
