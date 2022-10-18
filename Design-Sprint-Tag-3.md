@@ -11,7 +11,7 @@ Letztendlich hat sich ein ideales Flow von 8 Handlungsschritte ergeben, das man 
 
 Zusammenfassend stellte das Finale Ergebnis, das Storyboard dar. Welches essentielle Reihenfolgen der Aktionsschritte, die man von Aufrufen der Webseite bis zu der Betätigung der Buchung benötigt.
 
-Hier sind die Handlungsschritte bzw. das ideales Flow:
+Hier sind die Handlungsschritte bzw. das ideale Flow:
 -	Aufruf der Webseite durch den Benutzer.
 -	Die Registrierung oder das Einlogen in der Webseite.
 -	Das Level des Kurses auswählen.
