@@ -1,10 +1,12 @@
-# Experteninterview (Wochenende)
+# Experteninterview 
 
 Der Leiter des Workshops "Design Sprint" schickte uns vor dem ersten Sprint-Tag eine E-Mail, in der er den Ablauf des ersten Tages erklärte und darauf hinwies, dass am Montag von 13.00 bis 14.00 Uhr ein Interview geführt werden sollte. Das Team hat sich dazu entschlossen, das Wochenende vor den Design Sprints zu treffen um die verschiedenen Experten zu recherchieren. Das Team strebte an den Fokus auf bestimmte Experten zu legen die relevant für ein Interview sind. Der Fokus hier lag auf Imker die wir mit einer angefertigten E-Mail benachrichtigten. 
 Da die Frist sehr kurz war und der Design Sprint am Montag beginnen sollte, konnten wir bis dahin leider keine Antworten erhalten. 
 
 Deshalb hat sich das Team den Lösung Ansatz gewidmet 2 Team-Mitglieder aus unserer Gruppe zu befragen die in diesem Fall das nötige Know-How besitzen um die Interview Fragen Professionell beantworten zu können. 
 Dadurch das Merve Eser im vorigen Semester sich mit Projekt 3 und der Thematik mit dem Aussterben von Bienen auseinandergesetzt hat und Walid Alghanim in seinem Umfeld Freunde hat die sich mit Imkerei beschäftigen konnten wir am Montag unser Experteninterview durchführen.
+
+<img width="700" alt="Antwort-Interviews.png" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Antwort-Interviews.png"><br>
 
 Dennoch hat sich das Team mit einer Abstimmung dafür entschieden für das Projekt 1 einen Experten heran zu holen.
 Wir haben uns Per Email mit Ihm verständigt und sind dabei ein Termin mit Ihm zu vereinbaren für die nächsten Wochen.
