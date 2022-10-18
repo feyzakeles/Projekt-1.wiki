@@ -17,7 +17,7 @@ Das Team besteht aus fünf Mitglieder. Damit das Projekt ordnungsgemäß und ang
 
 # How Might We & Voting
 
-Durch unser Interview von unseren 2 Teammitgliedern, war es möglich die HMW-Fragen ab zu leiten und zu einem gewonnen Konzept einzuordnen. Wir entschieden uns dafür, eine Webseite zu erstellen, die den Fokus auf das Buchen von Schulungen für Imkerei bereitstellen soll.
+Durch unser Interview von unseren 2 Teammitgliedern war es möglich, die HMW-Fragen ab zu leiten und zu einem gewonnen Konzept einzuordnen. Wir entschieden uns dafür, eine Webseite zu erstellen, die den Fokus auf das Buchen von Schulungen für Imkerei bereitstellen soll.
 
 Dementsprechend fand ein Voting über die HMW-Fragen statt, wodurch wir anfingen, jegliche gewonnene Information zu analysieren. Dadurch konnten wir eine Diskussionsrunde durchführen und am Ende schlussfolgern, dass die Ideale Lösung eine Webseite mit dem Fokus auf einem Buchungstool für Schulungen sei, sodass Hobbygärtner und unerfahrene Menschen deren Wissen und Handlungen da durch verbessern können.
 
