@@ -1,7 +1,7 @@
 # Willkommen zu dem Bienenprojekt
 
 <p align="center">
-<img height="400" width="950"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Biene_Sonnenblumen.jpg"><br>
+<img height="400" width="900"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Biene_Sonnenblumen.jpg"><br>
 </p>
 
 
