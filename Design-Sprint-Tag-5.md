@@ -84,7 +84,7 @@ Aufzeichnung
 
 > **Beruhigung:** Wenn Sie nicht weiterkommen, zögern Sie nicht, uns zu fragen, und wir werden uns wiederholen.  Wenn Sie nicht wissen, was Sie tun sollen, lassen Sie es uns wissen, denn es ist wichtig, dass wir Ihnen nicht vorschreiben, welche Elemente Sie auswählen oder was Sie anklicken sollen.
 
-### Fragen nach den User Tests:
+### Fragen nach dem Ablauf des Protokolls:
 
 * Wie intuitiv fanden Sie den Prototyp?
 * Fanden Sie die Funktionen und die Navigation der Website gut und verständlich?
