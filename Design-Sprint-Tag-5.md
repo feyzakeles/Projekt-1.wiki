@@ -95,3 +95,13 @@ Aufzeichnung
 * Welche Funktionen fanden Sie gut, welche nicht?
 * Würden Sie diese "Website" in der Zukunft nutzen?
 * Können Sie sich vorstellen das andere Personen bei der Navigation in dieser Website Schwierigkeiten haben könnten?
+
+
+
+
+
+# Evaluierung der Ergebnisse nach dem User Test
+
+
+
+
