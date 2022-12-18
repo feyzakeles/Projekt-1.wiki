@@ -19,27 +19,27 @@
 * Überprüfung der Aufnahmefunktion : Screen-Sharing, Kamera
 
 ### Am Anfang der Nutzertest:
-Begrüßung der Testperson.
-Bedanken, dass die Testperson für den Test, sich die Zeit genommen hat.
-Vorstellung des Teams (Um die Testperson betraut zu machen).
-Vorstellung des Projektes und der Ziele.
-Testperson darauf hinweisen, dass der Prototyp mit Hilfe eines Computers getestet werden soll.
-Testpersonen mitteilen, dass es kein richtig oder falsch gibt!  (vertraut machen)
-Testperson mitteilen, wie viel Zeit sie für den Test hat.
-Aufzeichnung der Stimme und des Bildschirms (nachdem man die Einverständniserklärung geklärt hat)
-Kamera anschalten, um die Testperson zu beobachten
-Screen-Sharing freigeben
+* Begrüßung der Testperson.
+* Bedanken, dass die Testperson für den Test, sich die Zeit genommen hat.
+* Vorstellung des Teams (Um die Testperson betraut zu machen).
+* Vorstellung des Projektes und der Ziele.
+* Testperson darauf hinweisen, dass der Prototyp mit Hilfe eines Computers getestet werden soll.
+* Testpersonen mitteilen, dass es kein richtig oder falsch gibt!  (vertraut machen)
+* Testperson mitteilen, wie viel Zeit sie für den Test hat.
+* Aufzeichnung der Stimme und des Bildschirms (nachdem man die Einverständniserklärung geklärt hat)
+* Kamera anschalten, um die Testperson zu beobachten
+* Screen-Sharing freigeben
 
 
 ### Fragen zu den Ablauf der Beobachtung während der Nutzertest
-Wie geht die Testperson dabei vor?
-Welche Anliegen oder Bedenken hat die Testperson?
-Was bereitet die Testperson?
-Wo hält die Testperson an?
-Welche Motivationen liegen der Vorgehensweise der Testperson zugrunde?
-Wie wird die Testperson unter Zeitdruck handeln?
-Warum haben die Testperson ein bestimmtes Verhalten gezeigt, eine bestimmte Entscheidung getroffen? (Probanden darum bitten, laut zu denken)
-Welche Funktionen werden übersehen oder haben Schwierigkeiten?
+* Wie geht die Testperson dabei vor?
+* Welche Anliegen oder Bedenken hat die Testperson?
+* Was bereitet die Testperson?
+* Wo hält die Testperson an?
+* Welche Motivationen liegen der Vorgehensweise der Testperson zugrunde?
+* Wie wird die Testperson unter Zeitdruck handeln?
+* Warum haben die Testperson ein bestimmtes Verhalten gezeigt, eine bestimmte Entscheidung getroffen? (Probanden darum bitten, laut zu denken)
+* Welche Funktionen werden übersehen oder haben Schwierigkeiten?
 
 
 ## Ablauf des Interviews
@@ -48,50 +48,50 @@ Welche Funktionen werden übersehen oder haben Schwierigkeiten?
 
 
 ### Einstigsfragen:
-können Sie sich bitte kurz vorstellen?
-Wie Alt sind Sie?
-kennen Sie was Bienen sind bzw. haben Sie schon über Bienen gehört ?
-Was wissen Sie allgemein über Bienen?
-Was Verstehen Sie unter dem Begriff "Bienenschutz"
-Kennen Sie sich über Pflanzen aus? Bienenpflanzen?
+* können Sie sich bitte kurz vorstellen?
+* Wie Alt sind Sie?
+* kennen Sie was Bienen sind bzw. haben Sie schon über Bienen gehört ?
+* Was wissen Sie allgemein über Bienen?
+* Was Verstehen Sie unter dem Begriff "Bienenschutz"
+* Kennen Sie sich über Pflanzen aus? Bienenpflanzen?
 
 > **Beruhigung:** Die Ihnen zur Verfügung gestellte Website ist nur ein Prototyp und noch keine fertige Website. Es ist daher möglich, dass einige Funktionen noch nicht richtig funktionieren. Der Zweck dieses User Tests ist es, das Verständnis und die Intuition der Funktionen, an die wir gedacht haben, zu testen. Es gibt also keine richtigen oder falschen Antworten. Unser Ziel ist es, unser Konzept zu verbessern und zu erweitern. Deshalb ist es für uns sehr hilfreich, Ihre Meinung zu hören. Wir werden Ihnen gleich das Szenario erklären. Beim Testen des Prototyps Es ist wichtig, dass Sie Ihre Ideen laut äußern. Dadurch können wir verstehen, warum Sie die Handlungen so durchführen, wie Sie es derzeit tun. Insbesondere, wenn Sie das Gefühl haben, dass etwas nicht gut durchdacht oder intuitiv ist, können Sie uns das direkt mitteilen. So können wir unseren Prototypen weiter anpassen und optimieren.
 
 ### Einverständniserklärung
 
-Hinweis: Wir möchten diesen User-Test aufzeichnen. Diese Aufzeichnung ist nur für die gruppeninterne Arbeit bestimmt und auf keinen Fall veröffentlicht. Nach der Bewertung werden wir die Aufzeichnung entfernen.
+> Hinweis: Wir möchten diesen User-Test aufzeichnen. Diese Aufzeichnung ist nur für die gruppeninterne Arbeit bestimmt und auf keinen Fall veröffentlicht. Nach der Bewertung werden wir die Aufzeichnung entfernen.
 
 Aufzeichnung 
-Ja oder Nein
-Wenn Ja bitte das Pop-Up für die Aufnahme im Zoom bestätigen
-Wenn Nein keine Aufnahme durchführen
+* Ja oder Nein
+* Wenn Ja bitte das Pop-Up für die Aufnahme im Zoom bestätigen
+* Wenn Nein keine Aufnahme durchführen
 
-Einlogendaten für die verschiedene Benutzer freigeben
-Link für den Prototyp teilen
-Screen-Sharing durchführen
+* Einlogendaten für die verschiedene Benutzer freigeben
+* Link für den Prototyp teilen
+* Screen-Sharing durchführen
 
 ### Szenarien formulieren
 
-Szenario 1: Du interessierst dich an Bienen, und möchtest gerne Imkerei als richtige Arbeit oder als Hobby ausüben. Du hast über eine Website gehört. Du rufst die Website "healthybee" , um dir die Schulungsangebote anzusehen und bei Interesse eine Schulung zu buchen.
+1. Szenario 1: Du interessierst dich an Bienen, und möchtest gerne Imkerei als richtige Arbeit oder als Hobby ausüben. Du hast über eine Website gehört. Du rufst die Website "healthybee" , um dir die Schulungsangebote anzusehen und bei Interesse eine Schulung zu buchen.
 
-Szenario 2: Du hast die Webseite angerufen und es wird bei dir eine Übersicht mit unterschiedlichen Menüfunktionen angezeigt. nun möchtest du die kommende Schulungsangebote ansehen. Du navigiert in der Kalender und guckst welche Schulungen in deinem gewünschten Monat angezeigt werden.
+2. Szenario 2: Du hast die Webseite angerufen und es wird bei dir eine Übersicht mit unterschiedlichen Menüfunktionen angezeigt. nun möchtest du die kommende Schulungsangebote ansehen. Du navigiert in der Kalender und guckst welche Schulungen in deinem gewünschten Monat angezeigt werden.
 
-Szenario 3: Du wählst nun ein Kurs (z.B "Kurs 1 ") für den Anfängerlevel und klickst auf buchen. Danach wählst du deine Zahlungsart (Paypal) und klickt auf weiter. Du kannst jetzt noch alle Eingaben prüfen und gucken , ob die stimmen. Wenn alles stimmt dann bestätigst mit dem Button "Buchen" oder stornierst du die Buchung.
+3. Szenario 3: Du wählst nun ein Kurs (z.B "Kurs 1 ") für den Anfängerlevel und klickst auf buchen. Danach wählst du deine Zahlungsart (Paypal) und klickt auf weiter. Du kannst jetzt noch alle Eingaben prüfen und gucken , ob die stimmen. Wenn alles stimmt dann bestätigst mit dem Button "Buchen" oder stornierst du die Buchung.
 
-Szenario 4: Du möchtest nun dir die verschiedene Bienenarten ansehen. Du soll nach Bienenarten navigieren und die Bieneninformationen lesen können.
+4. Szenario 4: Du möchtest nun dir die verschiedene Bienenarten ansehen. Du soll nach Bienenarten navigieren und die Bieneninformationen lesen können.
 
-Szenario 5: Du möchtest nun Hönig kaufen. Es soll die Shopseite geöffnet werden und eine Honigsorte gekauft werden.
+5. Szenario 5: Du möchtest nun Hönig kaufen. Es soll die Shopseite geöffnet werden und eine Honigsorte gekauft werden.
 
 > **Beruhigung:** Wenn Sie nicht weiterkommen, zögern Sie nicht, uns zu fragen, und wir werden uns wiederholen.  Wenn Sie nicht wissen, was Sie tun sollen, lassen Sie es uns wissen, denn es ist wichtig, dass wir Ihnen nicht vorschreiben, welche Elemente Sie auswählen oder was Sie anklicken sollen.
 
 ### Fragen nach dem User-Test:
 
-Wie intuitiv fanden Sie den Prototyp?
-Fanden Sie die Funktionen und die Navigation der Website gut und verständlich?
-War die Website  benutzerfreundlich für Sie?
-Gibt es Funktionen, die Sie vermisst haben?
-Welche Funktionen müssen noch  hinzugefügt werden ihrer Meinung nach ?
-Kennen Sie Anwendungen mit ähnlichen Funktionen?
-Welche Funktionen fanden Sie gut, welche nicht?
-Würden Sie diese "Website" in der Zukunft nutzen?
-Können Sie sich vorstellen das andere Personen bei der Navigation in dieser Website Schwierigkeiten haben könnten?
+* Wie intuitiv fanden Sie den Prototyp?
+* Fanden Sie die Funktionen und die Navigation der Website gut und verständlich?
+* War die Website  benutzerfreundlich für Sie?
+* Gibt es Funktionen, die Sie vermisst haben?
+* Welche Funktionen müssen noch  hinzugefügt werden ihrer Meinung nach ?
+* Kennen Sie Anwendungen mit ähnlichen Funktionen?
+* Welche Funktionen fanden Sie gut, welche nicht?
+* Würden Sie diese "Website" in der Zukunft nutzen?
+* Können Sie sich vorstellen das andere Personen bei der Navigation in dieser Website Schwierigkeiten haben könnten?
