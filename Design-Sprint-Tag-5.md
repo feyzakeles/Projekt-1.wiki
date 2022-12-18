@@ -102,6 +102,8 @@ Aufzeichnung
 
 # Evaluierung der Ergebnisse nach dem User Test
 
-
+<p align="center">
+<img height="400" width="900"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Biene_Sonnenblumen.jpg"><br>
+</p>
 
 
