@@ -1,14 +1,14 @@
-# Willkommen zu unserem Projekt 💻 
+# Willkommen zu dem Bienenprojekt
 
 <p align="center">
-<img height="400" width="1200"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/bee.jpg"><br>
+<img height="400" width="950"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Biene_Sonnenblumen.jpg"><br>
 </p>
 
 
 
+## Das Thema läutet:  **"Bienen sterben aus"**  🐝 <br>
 
 
-## Thema:  "Bienen sterben aus"  🐝 <br>
 
 | Projekt 1 - Vision & Konzept | Projekt 2 - Entwicklung | Projekt 3 - Evaluation |
 |:---:|:---:|:---:|
