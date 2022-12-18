@@ -10,13 +10,13 @@
 * Person E mit Fachkenntnisse im Bereich Bienenschutz: 09.12.2022 + 13:00
 
 ### **Checkliste vor dem Nutzertest:**
-Fragebogen bereitsstellen
-Einverständniserklärung (für die Aufnahme, könnte aber auch Mündlich erfolgen)
-Prototyp vorbereiten
-Rolle Verteilen im Team: Interviewer, Beobachter,Notizen
-Zoom Links zur Verfügung stellen + Erinnerung vor dem Interview schicken
-Notizen während der Usertest schreiben
-Überprüfung der Aufnahmefunktion : Screen-Sharing, Kamera
+* Fragebogen bereitsstellen
+* Einverständniserklärung (für die Aufnahme, könnte aber auch Mündlich erfolgen)
+* Prototyp vorbereiten
+* Rolle Verteilen im Team: Interviewer, Beobachter,Notizen
+* Zoom Links zur Verfügung stellen + Erinnerung vor dem Interview schicken
+* Notizen während der Usertest schreiben
+* Überprüfung der Aufnahmefunktion : Screen-Sharing, Kamera
 
 ### Am Anfang der Nutzertest:
 Begrüßung der Testperson.
@@ -70,7 +70,7 @@ Einlogendaten für die verschiedene Benutzer freigeben
 Link für den Prototyp teilen
 Screen-Sharing durchführen
 
-Szenarien formulieren
+### Szenarien formulieren
 
 Szenario 1: Du interessierst dich an Bienen, und möchtest gerne Imkerei als richtige Arbeit oder als Hobby ausüben. Du hast über eine Website gehört. Du rufst die Website "healthybee" , um dir die Schulungsangebote anzusehen und bei Interesse eine Schulung zu buchen.
 
@@ -82,4 +82,16 @@ Szenario 4: Du möchtest nun dir die verschiedene Bienenarten ansehen. Du soll n
 
 Szenario 5: Du möchtest nun Hönig kaufen. Es soll die Shopseite geöffnet werden und eine Honigsorte gekauft werden.
 
+> **Beruhigung:** Wenn Sie nicht weiterkommen, zögern Sie nicht, uns zu fragen, und wir werden uns wiederholen.  Wenn Sie nicht wissen, was Sie tun sollen, lassen Sie es uns wissen, denn es ist wichtig, dass wir Ihnen nicht vorschreiben, welche Elemente Sie auswählen oder was Sie anklicken sollen.
 
+### Fragen nach dem User-Test:
+
+Wie intuitiv fanden Sie den Prototyp?
+Fanden Sie die Funktionen und die Navigation der Website gut und verständlich?
+War die Website  benutzerfreundlich für Sie?
+Gibt es Funktionen, die Sie vermisst haben?
+Welche Funktionen müssen noch  hinzugefügt werden ihrer Meinung nach ?
+Kennen Sie Anwendungen mit ähnlichen Funktionen?
+Welche Funktionen fanden Sie gut, welche nicht?
+Würden Sie diese "Website" in der Zukunft nutzen?
+Können Sie sich vorstellen das andere Personen bei der Navigation in dieser Website Schwierigkeiten haben könnten?
