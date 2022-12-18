@@ -19,13 +19,13 @@ Notizen während der Usertest schreiben
 Überprüfung der Aufnahmefunktion : Screen-Sharing, Kamera
 
 ### Am Anfang der Nutzertest:
-> Begrüßung der Testperson.
-> Bedanken, dass die Testperson für den Test, sich die Zeit genommen hat.
-> Vorstellung des Teams (Um die Testperson betraut zu machen).
-> Vorstellung des Projektes und der Ziele.
-> Testperson darauf hinweisen, dass der Prototyp mit Hilfe eines Computers getestet werden soll.
->  Testpersonen mitteilen, dass es kein richtig oder falsch gibt!  (vertraut machen)
-> Testperson mitteilen, wie viel Zeit sie für den Test hat.
->  Aufzeichnung der Stimme und des Bildschirms (nachdem man die Einverständniserklärung geklärt hat)
->  Kamera anschalten, um die Testperson zu beobachten
->  Screen-Sharing freigeben
+> > Begrüßung der Testperson.
+> > Bedanken, dass die Testperson für den Test, sich die Zeit genommen hat.
+> > Vorstellung des Teams (Um die Testperson betraut zu machen).
+> > Vorstellung des Projektes und der Ziele.
+> > Testperson darauf hinweisen, dass der Prototyp mit Hilfe eines Computers getestet werden soll.
+> >  Testpersonen mitteilen, dass es kein richtig oder falsch gibt!  (vertraut machen)
+> > Testperson mitteilen, wie viel Zeit sie für den Test hat.
+> >  Aufzeichnung der Stimme und des Bildschirms (nachdem man die Einverständniserklärung geklärt hat)
+> >  Kamera anschalten, um die Testperson zu beobachten
+> >  Screen-Sharing freigeben
