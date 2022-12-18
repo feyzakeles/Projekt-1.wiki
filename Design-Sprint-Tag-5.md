@@ -98,17 +98,19 @@ Aufzeichnung
 
 
 
-
-
 # Evaluierung der Ergebnisse nach dem User Test
+
+Nach Durchführung des Interviews wurde auf der Grundlage der Notizen des Protokollanten eine Tabelle erstellt, in der sowohl die positiven als auch die negativen Punkte der Testpersonen aufgelistet wurden.
 
 <p align="center">
 <img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/UserTest_one.png"><br>
 </p>
 
+
 <p align="center">
 <img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_two.png"><br>
 </p>
+
 
 <p align="center">
 <img height="400" width="400"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_protokoll_task.png"><br>
