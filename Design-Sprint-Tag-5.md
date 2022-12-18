@@ -111,6 +111,7 @@ Nach Durchführung des Interviews wurde auf der Grundlage der Notizen des Protok
 <img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_two.png"><br>
 </p>
 
+Anschließend wurden in zwei Spalten die verschiedenen Änderungen, die wir in dem Protokoll verbessern wollen, aufgeteilt. 
 
 <p align="center">
 <img height="400" width="400"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_protokoll_task.png"><br>
