@@ -103,14 +103,14 @@ Aufzeichnung
 # Evaluierung der Ergebnisse nach dem User Test
 
 <p align="center">
-<img height="400" width="900"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/UserTest_one.png"><br>
+<img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/UserTest_one.png"><br>
 </p>
 
 <p align="center">
-<img height="400" width="900"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_two.png"><br>
+<img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_two.png"><br>
 </p>
 
 <p align="center">
-<img height="400" width="900"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_protokoll_task.png"><br>
+<img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_protokoll_task.png"><br>
 </p>
 
