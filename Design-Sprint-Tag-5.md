@@ -111,6 +111,6 @@ Aufzeichnung
 </p>
 
 <p align="center">
-<img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_protokoll_task.png"><br>
+<img height="400" width="500"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_protokoll_task.png"><br>
 </p>
 
