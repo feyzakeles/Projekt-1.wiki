@@ -1,6 +1,6 @@
 # User Test
 
-## Vorbereitung vor dem User Test
+## Vorbereitung vor dem User Tests
 
 ### **Termine für Interview:**
 * Person A ohne besondere Kenntnisse(Novize): 05.12.2022 + 17:00
@@ -9,7 +9,7 @@
 * Person D mit starken Interesse an Bienen: 07.12.2022 + 18:15
 * Person E mit Fachkenntnisse im Bereich Bienenschutz: 09.12.2022 + 13:00
 
-### **Checkliste vor dem Nutzertest:**
+### **Checkliste vor den User Tests:**
 * Fragebogen bereitsstellen
 * Einverständniserklärung (für die Aufnahme, könnte aber auch Mündlich erfolgen)
 * Prototyp vorbereiten
@@ -18,7 +18,7 @@
 * Notizen während der Usertest schreiben
 * Überprüfung der Aufnahmefunktion : Screen-Sharing, Kamera
 
-### Am Anfang der Nutzertest:
+### Am Anfang der User Tests:
 * Begrüßung der Testperson.
 * Bedanken, dass die Testperson für den Test, sich die Zeit genommen hat.
 * Vorstellung des Teams (Um die Testperson betraut zu machen).
@@ -31,7 +31,7 @@
 * Screen-Sharing freigeben
 
 
-### Fragen zu den Ablauf der Beobachtung während der Nutzertest
+### Fragen zu den Ablauf der Beobachtung während der User Tests:
 * Wie geht die Testperson dabei vor?
 * Welche Anliegen oder Bedenken hat die Testperson?
 * Was bereitet die Testperson?
@@ -84,7 +84,7 @@ Aufzeichnung
 
 > **Beruhigung:** Wenn Sie nicht weiterkommen, zögern Sie nicht, uns zu fragen, und wir werden uns wiederholen.  Wenn Sie nicht wissen, was Sie tun sollen, lassen Sie es uns wissen, denn es ist wichtig, dass wir Ihnen nicht vorschreiben, welche Elemente Sie auswählen oder was Sie anklicken sollen.
 
-### Fragen nach dem User-Test:
+### Fragen nach den User Tests:
 
 * Wie intuitiv fanden Sie den Prototyp?
 * Fanden Sie die Funktionen und die Navigation der Website gut und verständlich?
