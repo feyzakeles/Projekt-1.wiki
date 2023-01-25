@@ -1,4 +1,4 @@
-Für die Umsetzung des Prototypen hat sich die Gruppe für das Programm Figma entschieden, da die Gruppenmitglieder Merve Eser, Feyza Keles und Danyal Rafiei Samany sich damit durch deren Bachelorstudiengang Medieninformatik und durch die Anwendung des Programmes bei der Arbeit auskennen.
+Für die Umsetzung des Prototypen hat sich die Gruppe für das Programm Figma entschieden, da unser Team sich von einerseits sich durch deren Bachelorstudiengang Medieninformatik und andererseits durch die Anwendung des Programmes bei der Arbeit auskennt.
 
 Der Fokus liegt hier auf die wichtigsten Hauptseiten, die wie folgt genannt werden:
 Startseite, Registrierung, Schulung, Kalender, Bienenarten.
