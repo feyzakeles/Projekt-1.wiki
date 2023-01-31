@@ -8,3 +8,5 @@
 * [Sprint Tag 5](https://github.com/feyzakeles/Projekt-1/wiki/Design-Sprint-Tag-5)
 ## Projekt Vision & Konzept
 * [Vision](https://github.com/feyzakeles/Projekt-1/wiki/Vision)
+* [Konzept](https://github.com/feyzakeles/Projekt-1/wiki/Konzept)
+
