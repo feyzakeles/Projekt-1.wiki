@@ -45,7 +45,7 @@ Die Klasse Bienen aggregiert auf zwei Bienenarten. Die erste Art ist die Honigbi
 In den Schulungen werden die Schutzmaßnahmen und vieles mehr erlernte. Die Schulungen werden von Bienenexperten durchgeführt. Bienenvereine gehören zu Bienenexperten und somit bilden auch die Bienenvereine Schutzmaßnahmen.
 
 <p align="center">
-<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215878776-84af0307-b9d7-409c-82bf-e6b078b1de29.png"><br>
+<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215884172-9d58f8f6-1e7a-4b4f-b8f3-8a3933202af5.png"><br>
 </p>
 
 ## Nutzungskontext
