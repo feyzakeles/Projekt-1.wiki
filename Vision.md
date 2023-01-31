@@ -35,7 +35,7 @@ Nach der Domänenrecherche wurde ein Flussdiagramm erstellt. Das Flussdiagramm i
 Im System muss das Wissen über alle Informationen über die Bienen an die Nutzer weitergegeben werden. Ziel ist es auch, die Zahl der Imker und den regionalen Honigkonsum zu erhöhen. Aus diesem Grund beginnt das Flussdiagramm mit „Imkeranzahl und regionale Honig Konsum zu steigern“ und wurde als ovales Symbol dargestellt, um den Beginn des Flussdiagramms zu markieren. Darauf folgen die Aktionen „Informationsfluss“ und „Schulung“, die als rechteckiges Symbol verwendet wurden. Dies zeigt den Prozess, der notwendig ist, um ein Ergebnis zu erhalten. Je nach eingeschlagenem Weg können die Nutzer auf unterschiedliche Weise informiert werden. Aber die Aktionen werden wieder unterteilt und auf andere Bereiche ausgeweitet. Bei der Aktion „Informationsfluss“ muss der Themenbereich entschieden werden, für den ein Entscheidungssymbol eingefügt wurde. Hier können sich Nutzer über Bienenarten/Pflanzenarten oder über das Forum per Community-Austausch informieren. Auf der anderen Seite ist bei der Aktion ”Schulung“ zwischen den Bereichen”Weiterbildung/Einstieg/Arbeit“ und ”Bewusstsein für Maßnahmen schärfen“ entschieden werden, welche zu den unterschiedlichen Aktionen führen.
 
 <p align="center">
-<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215878776-84af0307-b9d7-409c-82bf-e6b078b1de29.png"><br>
+<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215883926-ea6ad4f9-fa20-41df-b7e0-5440dde99fdc.jpg"><br>
 </p>
 
 ## Klassendiagramm
