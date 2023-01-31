@@ -51,7 +51,7 @@ In den Schulungen werden die Schutzmaßnahmen und vieles mehr erlernte. Die Schu
 ## Nutzungskontext
 Die Spezifikation zur Verwendung von Kontexten basiert auf ISO 9241 Part 210 (Quelle...). Es wurden nur die unmittelbaren Stakeholder Bienenvereine und Bienenfreunden berücksichtigt, da die anderen Stakeholder nur potenzielle Stakeholder waren und der gesamte Fokus auf Bienenfreude und Vereine lag. Die folgende Abbildung  zeigt die Spezifikation des Nutzungskontexts.
 <p align="center">
-<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215878776-84af0307-b9d7-409c-82bf-e6b078b1de29.png"><br>
+<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215884398-f5bd7653-eedb-46ee-bad7-bc63cfe0710e.jpg"><br>
 </p>
 
 Die obige Tabelle zeigt die unterschiedlichen Merkmale, Bedürfnisse und Ziele unserer direkten Stakeholder. Diese Eigenschaften sind von Person zu Person unterschiedlich. Es geht also darum, Gemeinsamkeiten zwischen verschiedenen Interessengruppen zu finden, nämlich das Interesse an Bienen und der Umwelt. Die Plattform kann von verschiedenen Personen genutzt werden und wird verschiedene Punkte erleichtern:
