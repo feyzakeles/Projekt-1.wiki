@@ -27,7 +27,7 @@ Genauso wurden auch diese unter punkte für die Honigbiene recherchiert: Bienenv
 Weitere Informationen zur der Domänenrecherche finden Sie in dem Abb.
 
 <p align="center">
-<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215878776-84af0307-b9d7-409c-82bf-e6b078b1de29.png"><br>
+<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215883572-efcc2c7d-9b73-4f9e-afdb-f048c86c0e76.png"><br>
 </p>
 
 ## Flussdiagramm
