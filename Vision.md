@@ -3,4 +3,7 @@ Dies geschieht mit Hilfe einer Webbasierte Anwendung, die regionalen Imkern Schu
 
 ### Nutzungsproblem
 Der Pro-Kopf-Verbrauch an Honig liegt in Deutschland bei 1,3 kg/Jahr und ist damit einer der Weltmeister im Honigkonsum. Ungefähr ein Drittel des Verbrauchs entfallen auf deutsche Imker, der Rest wird importiert. Trotz des hohen Verbrauchs ist die Zahl der Bienenvölker in Deutschland rückläufig. Dies hat zu unterschiedlichen Debatten geführt, wie z.B. die Frage, ob die Pflanzenbestäubung für Bienen in Zukunft gewährleistet werden kann, die Anzahl der Imker weit unter dem Bevölkerungsbedarf und Verkauf von lokalem Honig von regionalen Imkern zu fairen Preisen. Die nachfolgende Abbildung zeigt die verschiedenen Länder, aus denen Deutschland die größte Menge an Honig importiert. Die wichtigsten davon sind unter anderen die Ukraine, Mexiko und Argentinien, die zusammen fast fünfundvierzig Prozent des Honigverbrauchs in Deutschland decken.
+<p align="center">
+<img height="400" width="600"alt="bee.jpg" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/Usertest_two.png"><br>
+</p>
 
