@@ -9,4 +9,5 @@
 ## Projekt Vision & Konzept
 * [Vision](https://github.com/feyzakeles/Projekt-1/wiki/Vision)
 * [Konzept](https://github.com/feyzakeles/Projekt-1/wiki/Konzept)
+* [Meilensteine](https://github.com/feyzakeles/Projekt-1/wiki/Konzept)
 
