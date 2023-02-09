@@ -36,7 +36,6 @@ Brauchen eine andere Lösung:
 - Recherche: Bienenweiden Anbieter->(Bingenheimer Saatgut AG), APis, Samenmischung, Blühdauer,Standort, Lebensdauer von Pflanzen und Co2 Ausstoß.
 - 20-25 Anforderungen
 - Content Model
-- Zuchtbienen 
 
 Entscheidung:
 Als Team wurde für Blühstreifen-Rechner entschieden
