@@ -38,10 +38,10 @@ Brauchen eine andere Lösung:
 - Content Model
 - Zuchtbienen 
 
-Nächster Schritt:
+Entscheidung:
 Als Team wurde für Blühstreifen Rechner entschieden
-
-Nächste Teamtreffen: 09.02.23
+Nächster schritt:
+Teamtreffen: 09.02.23
 - Recherche durchführen
 - Prototyp usw. nach Blühstreifen Rechner ändern
 - Dokumentieren
