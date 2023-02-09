@@ -44,7 +44,7 @@ Als Team wurde für Blühstreifen-Rechner entschieden
 Nächster Schritt:
 Teamtreffen: 09.02.23
 - Recherche durchführen
-- Prototyp usw. nach Blühstreifen Rechner ändern
+- Prototyp usw. nach Blühstreifen-Rechner ändern
 - Dokumentieren
 
 Abgabe in 6 Wochen
