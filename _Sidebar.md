@@ -11,5 +11,5 @@
 * [Konzept](https://github.com/feyzakeles/Projekt-1/wiki/Konzept)
 
 ## Meilensteine
-* [Protokolle](https://github.com/feyzakeles/Projekt-1/wiki/Meilensteingepräche)
+* [Protokolle](https://github.com/feyzakeles/Projekt-1/wiki/Meilensteingespräche)
 
