@@ -40,6 +40,7 @@ Brauchen eine andere Lösung:
 
 Entscheidung:
 Als Team wurde für Blühstreifen Rechner entschieden
+
 Nächster schritt:
 Teamtreffen: 09.02.23
 - Recherche durchführen
