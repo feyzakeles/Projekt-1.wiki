@@ -48,3 +48,17 @@ Teamtreffen: 09.02.23
 - Dokumentieren
 
 Abgabe in 6 Wochen
+
+### Anmerkungen von Herr Prof. Hartmann: 
+
+- auch Tiere sind potentiell (abhängig von der Domäne) stakeholder (wenn Sie das nicht glauben, bitte recherchieren, z.B.: https://link.springer.com/chapter/10.1007/978-3-030-97142-7_14). Bienen (es geht um Bienensterben) sind in Ihrem Projekt selbstverständlich definitiv stakeholder.
+
+- Imker sind aus meiner Sicht Teil des Problems und nicht geeignet, Teil der Lösung zu sein. Warum? Imker töten Bienenköniginnen und nehmen damit einen massiven Eingriff in die genetische Diversität von Bienen ein (Bienenköniginnen produzieren den Nachwuchs eines Bienenvolkes, wenn die Bienenkönigin getötet worden ist, ersetzt der Imker sie mit einer Zuchtbiene, die er kauft (von einem Züchter, der natürlich nur bestimmte Bienenmerkmale züchtet)) und reduzieren damit die Überlebenschancen, da sie die Gen-Vielfalt von Bienen mutwillig reduzieren. 
+Wann töten Imker Bienen? Wenn das Bienenvolk: 1) wenig Honig produziert, 2) schwärmt oder 3) aggressiv erscheint.
+
+Zu 1: wenn Bienen wenig Nektar finden, produzieren sie wenig Honig. Ein anderer Grund ist, dass Bienenvölker mit zunehmendem Alter weniger Honig produzieren. Was erkennen wir daran: Imker sehen Bienen IN ERSTER LINIE als NUTZTIERE.
+
+Zu 2: Bienen schwärmen, wenn sie in ihrer Bienenstock-Umgebung wenig Nahrung finden; zudem ist es ein natürliches Verhalten, dass Bienenvölker mit der
+Zeit schwärmen, um andere Standorte zu finden.
+
+Zu 3: Bienen werden als „aggressiv“ bezeichnet, wenn sie Ihre Nahrung für den Winter (==Honig) gegenüber Nichtbienen (z.B: Imkern) verteidigen….. aus meiner Sicht ein natürliches Verhalten…..das sollte nicht dazu führen, dass man die Königin tötet und das Volk austauscht.
