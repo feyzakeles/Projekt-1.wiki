@@ -4,6 +4,7 @@
 * [Einleitung](https://github.com/feyzakeles/Projekt-1/wiki/Einleitung)
 * [Vision](https://github.com/feyzakeles/Projekt-1/wiki/Vision)
 * [Konzept](https://github.com/feyzakeles/Projekt-1/wiki/Konzept)
+* [Architektur](https://github.com/feyzakeles/Projekt-1/wiki/Architektur)
 * [Fazit](https://github.com/feyzakeles/Projekt-1/wiki/Fazit)
 
 
