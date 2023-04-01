@@ -28,6 +28,7 @@ sich zuerst anmelden. Wenn der Nutzer bereits ein Konto besitzt, kann er sich di
 einloggen. Wenn er kein Konto hat, sollte er sich zuerst registrieren.
 <img width="432" alt="Bildschirmfoto 2023-04-01 um 20 22 00" src="https://user-images.githubusercontent.com/32927216/229308135-6adab0c7-10bc-4bfe-96fd-9832d613ec27.png">
 <img width="422" alt="Bildschirmfoto 2023-04-01 um 20 22 09" src="https://user-images.githubusercontent.com/32927216/229308215-b07662fb-5be2-436e-95c0-a4a13a7678a5.png">
+<img width="441" alt="Bildschirmfoto 2023-04-01 um 20 22 17" src="https://user-images.githubusercontent.com/32927216/229308244-85608e90-c3b6-45f4-b079-78689d939c51.png">
 
 Im nächsten Prototyp öffnet der Benutzer das System und gelangt zur Startseite (Ka-
 talog). Im Hauptbereich gibt es einen Slider, auf dem verschiedene Bienenweiden bzw.
