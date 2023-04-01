@@ -21,3 +21,43 @@ Für die zukünftige Implementierung des Blühstreifenrechners soll ein Navigati
 ![Navigationsmodell](https://github.com/feyzakeles/Projekt-1/blob/main/images/Navigationsmodell.png)
 
 ## Prototyp
+Zum Abschluss des Projekts 1 wurde ein Prototyp erstellt, der auf einer Smartphone-
+Ansicht basiert. Im ersten Prototyp, mit dem der Benutzer interagiert, sind Registrierungs-
+und Login-Ansichten zu sehen (s. Anhang D, 18, 19, 20, 21 und 22). Der Benutzer muss
+sich zuerst anmelden. Wenn der Nutzer bereits ein Konto besitzt, kann er sich direkt
+einloggen. Wenn er kein Konto hat, sollte er sich zuerst registrieren.
+
+Im nächsten Prototyp öffnet der Benutzer das System und gelangt zur Startseite (Ka-
+talog). Im Hauptbereich gibt es einen Slider, auf dem verschiedene Bienenweiden bzw.
+Bienenpflanzen gezeigt werden. Das Ziel dabei ist es, Benutzer anzusprechen, die keine
+bestimmte Pflanze suchen, sich aber für eine Pflanze interessieren. Unter dem Slider be-
+finden sich zwei Buttons mit der Aufschrift Bienenpflanze und Bienenweide. In Abbildung
+23 wurde „Bienenweide“ ausgewählt und in Abbildung 24 „Bienenpflanze“. Wenn ein Be-
+nutzer auf einen der Buttons klickt, z.B. „Bienenweide“, öffnet sich eine Liste mit den
+Bienenweide. Im Katalog können auch Pflanzen als Favoriten markiert werden, um später
+darauf zurückgreifen zu können s. Abb. 25. Die favorisierten Pflanzen werden im Profil
+des Benutzers gespeichert s. Abbildung 41. In der oberen rechten Ecke befindet sich eine
+Filterfunktion, mit der die Suchergebnisse nach Marke, Einheit, Bereich und Aussaatzeit
+gefiltert werden können s. Abbildung 26.
+Im oberen Bereich gibt es ein Suchfeld, in dem Pflanzen gesucht werden können s. Abbil-
+dung 27. Nachdem der Nutzer eine Weide ausgewählt hat, gelangt er zur Ansicht, in der
+alle Informationen zur jeweiligen Pflanze zu sehen sind. Zu den Informationen gehören
+z.B. die pflanzliche oder tierische Erzeugnisart, die Verwendung im Innen- und Außen-
+bereich, die Marke, besondere Merkmale, die Anzahl der Einheiten und die Aussaatzeit.
+Nachdem der Benutzer sich für eine Weide entschieden hat, kann er über das „+“ in der
+oberen Ecke die Erntezeit eintragen und somit seine eigene Erntezeitverfolgung starten (s.
+Abbildungen 28, 29, 30. Alle Berechnungsergebnisse des Blühstreifenrechners und die Ern-
+tezeitverfolgungen werden im Menüpunkt „Meine Pflanzen“ abgespeichert s. Abbildungen
+31 und 32.
+Abbildung 33 zeigt den Blühstreifenrechner, der in zwei Buttons für Fläche und Topf
+unterteilt ist. Um die CO2-Emissionen zu berechnen, muss die angestrebte Fläche in
+Quadratmetern eingegeben werden. Um herauszufinden, wie viele Monate Blütezeit noch
+verbleiben, wird der geplante Erntemonat abgefragt, s. Abbildungen 34, 35 und 36. Das
+Ergebnis der Beispielrechnung ist in Abbildung 37 zu finden. Um die CO2-Emissionen
+eines Topfes zu berechnen, werden die Länge, Breite und Höhe des Topfes benötigt, s.
+Abbildungen 38 und 39. Das Ergebnis ist in Abbildung 40 zu sehen.
+Im Profil des Nutzers befinden sich allgemeine Profildaten sowie, wie erwähnt, die favori-
+sierten Pflanzen, s. Abbildung 41.
+
+
+
