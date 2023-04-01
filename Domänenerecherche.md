@@ -1,4 +1,27 @@
 ## Domänenrecherche
+Die Domänenrecherche (s. Anhang A) für eine System, die sich auf Bienen und Blühstrei-
+fenrechner mit CO2-Kalkulation konzentriert, kann die folgenden Aspekte umfassen:
+* **Bienen:** Ein wichtiger Fokus der System ist die Rolle der Bienen in der Bestäubung
+und wie Blühstreifen dabei helfen können, die Bienenpopulationen zu fördern. Die
+Domänenrecherche sollte sich mit den verschiedenen Arten von Bienen und ihren
+Nist- und Nahrungsbedürfnissen befassen, um sicherzustellen, dass die App Infor-
+mationen bietet, die für den Schutz und die Förderung von Bienenpopulationen
+relevant sind.
+* **Blühstreifen:** Wie bei der Blühstreifenrechner-App ist das Verständnis der ver-
+schiedenen Arten von Blühstreifen und ihrer Auswirkungen auf die Umwelt wichtig.
+Die Domänenrecherche sollte sich auch mit den idealen Pflanzabständen, der Pflan-
+zendichte und den Arten von Pflanzen befassen, die besonders förderlich für Bienen
+sind.
+* **CO2-Einsparungen:** Die Domänenrecherche sollte sich mit den verschiedenen Fak-
+toren befassen, die die CO2-Einsparungen eines Blühstreifens beeinflussen können,
+wie z.B. die Pflanzendichte, die Arten von Pflanzen und die Größe des Blühstreifens.
+
+Insgesamt ist die Domänenrecherche ein wesentlicher Schritt bei der Entwicklung einer
+System, um sicherzustellen, dass die System den spezifischen Anforderungen der Zielgrup-
+pe entspricht und ihre Ziele erreicht. Die Fokussierung auf Bienen und deren Bedeutung
+für die Umwelt kann dabei helfen, das Bewusstsein für den Umweltschutz und den Schutz
+der Artenvielfalt zu fördern.
+
 
 ## Flussdiagramm
 
