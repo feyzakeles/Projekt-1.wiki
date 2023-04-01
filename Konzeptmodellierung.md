@@ -24,6 +24,9 @@ Dieses Projekt hat zum Ziel, Landwirten und anderen Akteuren im ländlichen Raum
 
 
 ## Essential Use Case
+Essential Use Cases drücken das Wesentliche aus, was eine Softwareanwendung oder ein System tun muss, um die Ziele seiner Benutzer zu erfüllen. Sie weisen eine angemessene Detailtiefe auf, um die Kommunikation zwischen Stakeholdern und Entwicklern für Bereiche des Systems zu optimieren, die vom Team und den Stakeholdern bereits erfasst wurden. Im folgenden wurden durch die Anforderungen Essential Use Cases erstellt. Es wurden sechs wesentliche Anwendungsfälle erstellt, die sich im unteren Abbildung wiederzufinden sind.
+
+![Stakeholderanalyse](https://github.com/feyzakeles/Projekt-1/blob/8aac5e0e683febaf87882f921f1d786eea16464d/images/Projekt%201%20-%20Essentiell.jpg)
 
 
 ## User Story
