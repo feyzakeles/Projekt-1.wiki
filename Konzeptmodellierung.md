@@ -27,6 +27,15 @@ Dieses Projekt hat zum Ziel, Landwirten und anderen Akteuren im ländlichen Raum
 
 
 ## User Story
+User Storys sind eine Methode, um Anforderungen aus Sicht des Benutzers zu beschreiben und somit eine gemeinsame Verständnisgrundlage im Entwicklungsprozess zu schaffen. Sie bestehen aus einem kurzen Satz, der den Benutzer, das Ziel und den Nutzen beschreibt. Hier sind einige Beispiele von User Storys im Zusammenhang mit Blühstreifen:
+
+Als Landwirt möchte ich eine App verwenden können, um schnell und einfach den die Größe von Blühstreifen auf meinem Ackerland zu berechnen, damit ich die Artenvielfalt in meiner Region unterstützen und die Umwelt schonen kann.
+
+Als Gartenliebhaber möchte ich eine App nutzen können, um den perfekten Blühstreifen für meinen Garten zu planen, der nicht nur schön anzusehen ist, sondern auch Bienen, Schmetterlingen und anderen Insekten als Lebensraum dient.
+
+Als Umweltschützer möchte ich eine App verwenden können, um den Wert von Blühstreifen für die Umwelt zu berechnen, damit ich andere Menschen davon überzeugen kann, sich für den Erhalt der Artenvielfalt einzusetzen.
+
+Als Naturfreund möchte ich eine App nutzen können, um Informationen über verschiedene Bienenfreundliche Pflanzen zu erhalten, die ich in meinem Blühstreifen auf meinem Balkon verwenden kann, um die Umwelt zu unterstützen und die Artenvielfalt zu fördern.
 
 ## User Story Mapping
 
