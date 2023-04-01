@@ -108,6 +108,36 @@ das Interesse von Nutzenden an der Natur bzw. an Bienen. Das Ziel ist, die Arten
 Für die klare Ansicht der Nutzungskontexte kann auf: [Miro](https://miro.com/app/board/uXjVPPetzBg=/) zugegriffen werden.
 
 ## Zielhierarchie
+Der nächste Abschnitt befasst sich mit der Zielhierarchie. Dieser ist in drei Unterabschnitte unterteilt. Zunächst wurden die strategischen Ziele beschrieben, um die langfristigen Ziele zu ermitteln. Wie diese Ziele zu erreichen sind, wird in den taktischen Zielen beschrieben. Schließlich sind die operativen Ziele vorgestellt, um herauszufinden, womit diese Ziele erreicht werden können. 
+
+**Strategische Ziele**
+* Artenvielfalt fördern
+* Bienen schützen
+* Lebensraum für Bienen vermehren
+* Co2 Emission berechnen
+* Aussaatskalender im Überblick haben
+* Flächen und Bodenhaltungen mit Blühstreifenrechner herausbekommen
+
+
+**Taktische Ziele**
+* Das System muss Seiten zur Sensibilisierung für die Vorteile von Blühstreifen und zur Vermittlung von Kenntnissen über die Auswahl geeigneter Pflanzen und Anbautechniken anbieten
+* Das System muss den Zugang zu geeigneten Saatgutmischungen und Anbauzubehör ermöglichen
+* Das System muss die Möglichkeit bieten, die Pestizideinsätze in der Nähe von Blühstreifen zu überwachen und kontrollieren
+* Das System muss über einen Bereich verfügen, in dem die Berechnung nach der gewählten Bienenweideart ausgewählt werden kann.
+* Das System muss ein Bereich haben, wo Aussaatfläche (Fläche/Topf) eingetragen werden kann.
+* Das System muss nach der eingegebene Fläche das CO2 Emission automatisch ausrechnen lassen.
+* Das System muss die Aussaatskalender(ernten, keimen, blühen, Lebensdauer) der Bienenweide berechnen lassen.
+* Das System muss fähig sein, die verschiedenen Bienenpflanzen und Bienenweiden anzuzeigen.
+* Das System muss fähig sein, Informationen (allgemeine Aussaatskalender) über Pflanzen geben zu können.
+* Das System muss automatisch melden, ob es die Aussaatzeit nach dem Aussaatkalender betrifft.
+* Das System muss automatisch den CO2-Ausstoß nach der eingegebenen Fläche anzeigen.
+
+
+**Operative Ziele**
+
+* Es soll ein Smartphone Anwendung sein. Hierbei wird eine Client-Server-Modell entwickelt.
+* Da eine Benutzerregistrierung vorgesehen ist, sollte auch eine Datenbank implementiert werden
+
 
 
 ## SWOT-Analyse
