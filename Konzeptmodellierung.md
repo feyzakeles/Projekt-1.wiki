@@ -21,6 +21,9 @@ Dieses Projekt hat zum Ziel, Landwirten und anderen Akteuren im ländlichen Raum
 * _Das System muss die verständlichen Leitfäden und Informationsmaterialien zu rechtlichen Bestimmungen und Fördermöglichkeiten hinterlegen._
 
 ## Use Case Diagramm
+Im Folgenden wurde eine Use Case Diagramm für das System ”Healthybee“ erstellt. Diagramme wie diese wird verwendet, um Funktionen zu identifizieren und wie die Rollen mit ihnen interagieren. Um komplexe Beziehungen zwischen verschiedenen Anwendungsfällen darzustellen, stehen die Beziehungen Extend und Include zur Verfügung.
+
+![Use Case Diagramm]()
 
 
 ## Essential Use Case
