@@ -25,6 +25,11 @@ der Artenvielfalt zu fördern.
 ![Stakeholderanalyse](https://github.com/feyzakeles/Projekt-1/blob/80e5290c4a781ade48ca2013a88be856aacdf88c/images/Projekt%201%20-%20Doma%CC%88nenrecherche.jpg)
 
 ## Flussdiagramm
+Das Flussdiagramm beginnt mit dem Start der App. Der Benutzer wird aufgefordert, die Informationen für den Blühstreifen einzugeben, einschließlich Länge, Breite und Pflanzendichte.
+Sobald die Informationen eingegeben wurden, wird die App die CO2-Einsparungen berechnen und das Ergebnis anzeigen. Der Benutzer kann dann entscheiden, ob er die Berechnung erneut durchführen oder die App beenden möchte.
+Natürlich kann das Flussdiagramm je nach den spezifischen Anforderungen und Designentscheidungen der App variieren.
+
+![Stakeholderanalyse](https://github.com/feyzakeles/Projekt-1/blob/86a974a7170f9b3a5f21373c45a21cf1f2baa992/images/Projekt%201%20-%20Flussdiagramm.jpg)
 
 ## Klassendiagramm
 
