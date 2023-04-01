@@ -26,9 +26,12 @@ Ansicht basiert. Im ersten Prototyp, mit dem der Benutzer interagiert, sind Regi
 und Login-Ansichten zu sehen (s. Anhang D, 18, 19, 20, 21 und 22). Der Benutzer muss
 sich zuerst anmelden. Wenn der Nutzer bereits ein Konto besitzt, kann er sich direkt
 einloggen. Wenn er kein Konto hat, sollte er sich zuerst registrieren.
+
 <img width="432" alt="Bildschirmfoto 2023-04-01 um 20 22 00" src="https://user-images.githubusercontent.com/32927216/229308135-6adab0c7-10bc-4bfe-96fd-9832d613ec27.png">
 <img width="422" alt="Bildschirmfoto 2023-04-01 um 20 22 09" src="https://user-images.githubusercontent.com/32927216/229308215-b07662fb-5be2-436e-95c0-a4a13a7678a5.png">
 <img width="441" alt="Bildschirmfoto 2023-04-01 um 20 22 17" src="https://user-images.githubusercontent.com/32927216/229308244-85608e90-c3b6-45f4-b079-78689d939c51.png">
+
+
 
 Im nächsten Prototyp öffnet der Benutzer das System und gelangt zur Startseite (Ka-
 talog). Im Hauptbereich gibt es einen Slider, auf dem verschiedene Bienenweiden bzw.
@@ -43,6 +46,11 @@ des Benutzers gespeichert s. Abbildung 41. In der oberen rechten Ecke befindet s
 Filterfunktion, mit der die Suchergebnisse nach Marke, Einheit, Bereich und Aussaatzeit
 gefiltert werden können s. Abbildung 26.
 
+
+<img width="458" alt="Bildschirmfoto 2023-04-01 um 20 22 39" src="https://user-images.githubusercontent.com/32927216/229308282-fe2e3a78-05b3-47a9-8405-fb28d022b8d1.png">
+
+
+
 Im oberen Bereich gibt es ein Suchfeld, in dem Pflanzen gesucht werden können s. Abbil-
 dung 27. Nachdem der Nutzer eine Weide ausgewählt hat, gelangt er zur Ansicht, in der
 alle Informationen zur jeweiligen Pflanze zu sehen sind. Zu den Informationen gehören
@@ -53,6 +61,10 @@ oberen Ecke die Erntezeit eintragen und somit seine eigene Erntezeitverfolgung s
 Abbildungen 28, 29, 30. Alle Berechnungsergebnisse des Blühstreifenrechners und die Ern-
 tezeitverfolgungen werden im Menüpunkt „Meine Pflanzen“ abgespeichert s. Abbildungen
 31 und 32.
+<img width="421" alt="Bildschirmfoto 2023-04-01 um 20 22 48" src="https://user-images.githubusercontent.com/32927216/229308287-9f91b4b7-fe4c-4589-ab76-fa2cd21f47b3.png">
+<img width="448" alt="Bildschirmfoto 2023-04-01 um 20 22 56" src="https://user-images.githubusercontent.com/32927216/229308293-731da441-f775-4824-b52d-5ea75b2742bc.png">
+<img width="448" alt="Bildschirmfoto 2023-04-01 um 20 23 05" src="https://user-images.githubusercontent.com/32927216/229308299-600e0298-f1b4-4024-a0a0-b59a16dcf7ef.png">
+
 
 Abbildung 33 zeigt den Blühstreifenrechner, der in zwei Buttons für Fläche und Topf
 unterteilt ist. Um die CO2-Emissionen zu berechnen, muss die angestrebte Fläche in
@@ -63,6 +75,12 @@ eines Topfes zu berechnen, werden die Länge, Breite und Höhe des Topfes benöt
 Abbildungen 38 und 39. Das Ergebnis ist in Abbildung 40 zu sehen.
 Im Profil des Nutzers befinden sich allgemeine Profildaten sowie, wie erwähnt, die favori-
 sierten Pflanzen, s. Abbildung 41.
+
+<img width="462" alt="Bildschirmfoto 2023-04-01 um 20 23 14" src="https://user-images.githubusercontent.com/32927216/229308302-045bda0c-6916-4888-938c-9fc5c80edd57.png">
+<img width="445" alt="Bildschirmfoto 2023-04-01 um 20 23 22" src="https://user-images.githubusercontent.com/32927216/229308307-d5c33dd0-13ac-416c-af56-479cc17eac28.png">
+<img width="455" alt="Bildschirmfoto 2023-04-01 um 20 23 30" src="https://user-images.githubusercontent.com/32927216/229308312-497f61a9-23b2-49ef-8a83-72bc3704c688.png">
+<img width="441" alt="Bildschirmfoto 2023-04-01 um 20 23 37" src="https://user-images.githubusercontent.com/32927216/229308318-a138eb9c-d554-4841-b980-474ed5b14e0a.png">
+<img width="448" alt="Bildschirmfoto 2023-04-01 um 20 23 45" src="https://user-images.githubusercontent.com/32927216/229308322-8ebbddf2-ae7c-4e35-9ab9-eec9095a8706.png">
 
 
 
