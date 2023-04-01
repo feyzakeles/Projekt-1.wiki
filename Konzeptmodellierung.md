@@ -20,6 +20,9 @@ Dieses Projekt hat zum Ziel, Landwirten und anderen Akteuren im ländlichen Raum
 * _Das System muss die Zusammenarbeit mit Landwirten und anderen Stakeholdern, um die Akzeptanz und Umsetzung von Blühstreifen zu fördern._
 * _Das System muss die verständlichen Leitfäden und Informationsmaterialien zu rechtlichen Bestimmungen und Fördermöglichkeiten hinterlegen._
 
+Weitere Anforderungen sind in [Miro](https://miro.com/app/board/uXjVPPetzBg=/) zu sehen.
+
+
 ## Use Case Diagramm
 
 
