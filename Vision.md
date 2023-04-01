@@ -18,7 +18,7 @@ Bayern. Quelle: nach Faunistische Evaluierung von Blühflächen](https://github.
 Das Ziel dieser App ist es, Naturinteressierte eine einfache und zuverlässige Plattform zu bieten, um Blühstreifen gezielt und erfolgreich anzulegen. Die App soll dabei helfen, die geeignetsten Standorte für die Anlage von Blühstreifen zu finden, indem sie Informationen über die Bodenbeschaffenheit, CO2-Emissionen und weitere Faktoren liefert, die für das Wachstum der Bienenweiden von Bedeutung sind. Zudem soll die App eine Auswahl an geeignetem Saatgut bereitstellen und dabei helfen, die CO2-Menge, Saatgut sowie die Pflege der Blühstreifen zu kalkulieren. Die App soll auch Informationen über die Auswirkungen der Blühstreifen auf die Biodiversität und den Naturschutz liefern. Durch die Nutzung der Blühstreifenrechner-App sollen Nutzenden dazu befähigt werden, einen positiven Beitrag zum Schutz von Bienen und anderen Bestäubern und zur Förderung der Biodiversität zu leisten.
 
 ## Domänenrecherche
-Die Domänenrecherche (s. Anhang A) für eine System, die sich auf Bienen und Blühstrei-
+Die Domänenrecherche für eine System, die sich auf Bienen und Blühstrei-
 fenrechner mit CO2-Kalkulation konzentriert, kann die folgenden Aspekte umfassen:
 * **Bienen:** Ein wichtiger Fokus der System ist die Rolle der Bienen in der Bestäubung
 und wie Blühstreifen dabei helfen können, die Bienenpopulationen zu fördern. Die
@@ -51,7 +51,7 @@ Natürlich kann das Flussdiagramm je nach den spezifischen Anforderungen und Des
 ![Stakeholderanalyse](https://github.com/feyzakeles/Projekt-1/blob/86a974a7170f9b3a5f21373c45a21cf1f2baa992/images/Projekt%201%20-%20Flussdiagramm.jpg)
 
 ## Klassendiagramm
-Die Klasse **Blühstreifen ** repräsentiert einen Blühstreifen und speichert dessen Länge, Breite, Pflanzendichte und CO2-Einsparungen pro Quadratmeter. Die Methode „calculateTotalCO2Saved“ berechnet die Gesamtmenge an CO2, die durch den Blühstreifen eingespart wird.
+Die Klasse **Blühstreifen** repräsentiert einen Blühstreifen und speichert dessen Länge, Breite, Pflanzendichte und CO2-Einsparungen pro Quadratmeter. Die Methode „calculateTotalCO2Saved“ berechnet die Gesamtmenge an CO2, die durch den Blühstreifen eingespart wird.
 Die Klasse **Blühstreifenrechner** ist der Hauptkontroller der App und verwaltet einen einzelnen Blühstreifen sowie das Ergebnis der CO2-Berechnung. Die Methoden „calculateCO2Saved“ berechnet die CO2-Einsparungen basierend auf dem aktuellen Blühstreifen, und die Methoden „setBlühstreifen“, „setLength“, „setWidth und „setPlantDensity“ setzen die entsprechenden Parameter des Blühstreifens.
 
 ![Stakeholderanalyse](https://github.com/feyzakeles/Projekt-1/blob/5bd6f5564405baa5fb4d5212b0d796739015e726/images/Projekt%201%20-%20Klassendiagramm.jpg)
