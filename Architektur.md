@@ -1,3 +1,18 @@
+## Systemarchitektur
+Die Systemarchitektur unterteilt das System in Teilsysteme und deren Komponenten. Sie beschreibt die Systemstruktur und die Schnittstellen. Die Systemarchitektur ermöglicht eine umfassende Sicht auf das System. Die untere Abbildung zeigt die Systemarchitektur von Healthybee.
+
+bild
+
+Die Architektur besteht aus drei Hauptkomponenten: dem Backend-Server, der MySQL-Datenbank und dem React Native Frontend. Die Backend- und Datenbankkomponenten können auf einem Server gehostet werden, während das Frontend auf mobilen Geräten ausgeführt wird.
+
+Das Backend ist in Node.js geschrieben und bietet RESTful API-Endpunkte, die vom Frontend verwendet werden, um Daten zu speichern, abzurufen und zu aktualisieren. Das Backend kann auch eine Authentifizierungsschicht haben, die die Benutzeridentität verifiziert und autorisiert.
+
+Die MySQL-Datenbank speichert die Daten der App und kann von den API-Endpunkten des Backends verwendet werden, um Daten abzurufen und zu speichern. Die Datenbank kann auch verschiedene Operationen wie Transaktionen, Indizes und Sicherungen unterstützen, um die Datenspeicherung effizienter und sicherer zu machen.
+
+Das Frontend ist in React Native geschrieben und bietet eine native Benutzerschnittstelle für iOS- und Android-Geräte. Das Frontend verwendet die RESTful API-Endpunkte des Backends, um Daten abzurufen und zu aktualisieren, und bietet auch eine Benutzerschnittstelle zur Interaktion mit dem Benutzer. Das Frontend kann auch verschiedene native Funktionen wie GPS, Kamera und Benachrichtigungen nutzen, um eine bessere Benutzererfahrung zu bieten.
+
+Zusammen bieten diese Komponenten eine robuste und skalierbare Architektur für eine mobile App, die auf verschiedenen Plattformen ausgeführt werden kann. Das System kann auch verschiedene Tools und Technologien verwenden, um die Entwicklung, den Test und die Bereitstellung zu erleichtern
+
 ## Proof of Concept
 Der Proof of Concept (PoC) ist eine Methode, um die Machbarkeit und Funktionstüchtigkeit eines Konzepts oder einer Idee zu prüfen. Es ist ein vorläufiger Test, der dazu dient, das Potenzial eines Konzepts zu bewerten und seine Funktionsweise zu überprüfen, bevor es in die eigentliche Entwicklung geht. Der Proof of Concept soll zeigen, dass eine Idee umsetzbar ist, indem er demonstriert, dass das Konzept in der Praxis funktioniert. Die Abbildung proofofconcept gibt Informationen über die unterschiedlichen Funktionen, die Beschreibung, Exit-Kriterien und Fail-Kriterien sowie den Fallback.  Die Blühstreifenrechner-App soll Landwirten dabei helfen, Blühstreifen auf ihren Feldern anzulegen, um die Biodiversität zu fördern und damit die Artenvielfalt zu erhalten. Der Proof of Concept zeigt, dass die App tatsächlich in der Lage ist, die benötigten Daten zu sammeln, zu analysieren und dem Landwirt Empfehlungen für die Anlage von Blühstreifen zu geben. Für eine bessere Ansicht der Proof of Concept kann auf das  \href{https://miro.com/app/board/uXjVPPetzBg=/}{Miro-Board } zugegriffen werden.
 
