@@ -27,6 +27,7 @@ und Login-Ansichten zu sehen (s. Anhang D, 18, 19, 20, 21 und 22). Der Benutzer 
 sich zuerst anmelden. Wenn der Nutzer bereits ein Konto besitzt, kann er sich direkt
 einloggen. Wenn er kein Konto hat, sollte er sich zuerst registrieren.
 
+
 Im nächsten Prototyp öffnet der Benutzer das System und gelangt zur Startseite (Ka-
 talog). Im Hauptbereich gibt es einen Slider, auf dem verschiedene Bienenweiden bzw.
 Bienenpflanzen gezeigt werden. Das Ziel dabei ist es, Benutzer anzusprechen, die keine
@@ -39,6 +40,7 @@ darauf zurückgreifen zu können s. Abb. 25. Die favorisierten Pflanzen werden i
 des Benutzers gespeichert s. Abbildung 41. In der oberen rechten Ecke befindet sich eine
 Filterfunktion, mit der die Suchergebnisse nach Marke, Einheit, Bereich und Aussaatzeit
 gefiltert werden können s. Abbildung 26.
+
 Im oberen Bereich gibt es ein Suchfeld, in dem Pflanzen gesucht werden können s. Abbil-
 dung 27. Nachdem der Nutzer eine Weide ausgewählt hat, gelangt er zur Ansicht, in der
 alle Informationen zur jeweiligen Pflanze zu sehen sind. Zu den Informationen gehören
@@ -49,6 +51,7 @@ oberen Ecke die Erntezeit eintragen und somit seine eigene Erntezeitverfolgung s
 Abbildungen 28, 29, 30. Alle Berechnungsergebnisse des Blühstreifenrechners und die Ern-
 tezeitverfolgungen werden im Menüpunkt „Meine Pflanzen“ abgespeichert s. Abbildungen
 31 und 32.
+
 Abbildung 33 zeigt den Blühstreifenrechner, der in zwei Buttons für Fläche und Topf
 unterteilt ist. Um die CO2-Emissionen zu berechnen, muss die angestrebte Fläche in
 Quadratmetern eingegeben werden. Um herauszufinden, wie viele Monate Blütezeit noch
