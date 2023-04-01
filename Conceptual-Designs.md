@@ -1,5 +1,5 @@
 ## Conceptual Designs
-Das _Conceptual Design_ stellt verschiedene Objekte, Attribute und Operationen, die dem Entwicklungsteam helfen, ihr Blühstreifenrechner-Prototyp (siehe Abschnitt Prototyp) umzusetzen. Aus den Ergebnissen der Konzeptmodellierung wurde anschließend das _Conceptual Design _ abgeleitet. Dazu gehört eine Beschreibung der Faktoren, wie z. B. Objekte, Attribute und Operationen, die in dem Nutzungskontext enthalten sind. Aus diesen Informationen wurde daraufhin ein Affinity Diagramm (siehe Abbildung AffinityDiagramm) und Navigationsmodell (siehe Abbildung Navigationsmodell) erstellt.
+Das _Conceptual Design_ stellt verschiedene Objekte, Attribute und Operationen, die dem Entwicklungsteam helfen, ihr Blühstreifenrechner-Prototyp (siehe Abschnitt Prototyp) umzusetzen. Aus den Ergebnissen der Konzeptmodellierung wurde anschließend das _Conceptual Design_ abgeleitet. Dazu gehört eine Beschreibung der Faktoren, wie z. B. Objekte, Attribute und Operationen, die in dem Nutzungskontext enthalten sind. Aus diesen Informationen wurde daraufhin ein Affinity Diagramm (siehe Abbildung AffinityDiagramm) und Navigationsmodell (siehe Abbildung Navigationsmodell) erstellt.
 
 ## Objekte/Attribute/Operationen-Tabelle
 
