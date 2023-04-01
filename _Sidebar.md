@@ -3,7 +3,6 @@
 ## Projekt Vision & Konzept
 * [Einleitung](https://github.com/feyzakeles/Projekt-1/wiki/Einleitung)
 * [Vision](https://github.com/feyzakeles/Projekt-1/wiki/Vision)
-* [Domänenrecherche](https://github.com/feyzakeles/Projekt-1/wiki/Domänenerecherche)
 * [Konzeptmodellierung](https://github.com/feyzakeles/Projekt-1/wiki/Konzeptmodellierung)
 
 * [Conceptual-Design](https://github.com/feyzakeles/Projekt-1/wiki/Conceptual-Designs)
