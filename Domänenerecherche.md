@@ -1,3 +1,9 @@
+## Domänenrecherche
+
+## Flussdiagramm
+
+## Klassendiagramm
+
 ## Stakeholderanalyse
 Die Stakeholderanalyse wurde nach der _ISO 9241, Teil 210_ durchgeführt, um die Bedürfnisse und Erwartungen aller relevanten Interessengruppen zu identifizieren und zu verstehen. Die Stakeholderanalyse ist ein wichtiger Schritt für die Ermittlung von möglichen Anforderungen, da sie sicherstellt, dass die Ergebnisse der Anforderungen der verschiedenen Interessengruppen gerecht werden. Die Analyse wurde durchgeführt, indem alle Stakeholder des Projekts identifiziert wurden, um ihre Perspektiven und Prioritäten in Bezug auf das Projekt zu sammeln. Dazu gehören unter anderem Landwirte, Gartenbesitzer, Balkonbesitzer, Tierschutzverbände, etc. Durch die Berücksichtigung der Bedürfnisse und Anforderungen aller Stakeholder in der Projektplanung und -umsetzung wird gewährleistet, dass der Blühstreifenrechner einen maximalen Nutzen für alle Beteiligten bietet und die Ziele des Projekts erfolgreich erreicht werden können. Die Abbildung zeigt, dass die Stakeholder bekannt sein müssen und ihre Bezüge zum System (Interesse, Anspruch, Anrecht, Anteil) sowie ihre jeweiligen Objektbereiche ermittelt werden soll.
 
