@@ -6,8 +6,8 @@
 
 
 
-## Das Thema läutet:  **"Blühstreifenrechner als Lösungansatz gegen das
-Aussterben von Bienen"**  🐝 <br>
+## Das Thema läutet:  **Blühstreifenrechner als Lösungansatz gegen das
+Aussterben von Bienen**  🐝 <br>
 
 
 
