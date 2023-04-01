@@ -7,7 +7,7 @@
 * [Konzeptmodellierung](https://github.com/feyzakeles/Projekt-1/wiki/Konzeptmodellierung)
 
 * [Conceptual-Design](https://github.com/feyzakeles/Projekt-1/wiki/Conceptual-Designs)
-* [Architektur](https://github.com/feyzakeles/Projekt-1/wiki/Architektur)
+* [Programmstruktur](https://github.com/feyzakeles/Projekt-1/wiki/Programmstruktur)
 * [Fazit](https://github.com/feyzakeles/Projekt-1/wiki/Fazit)
 
 
