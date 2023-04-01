@@ -10,10 +10,9 @@ Die Motivation für die Entwicklung einer Blühstreifenrechner-App liegt in der 
 Laut der Ergebnisse des Forschungsprojekts für die \textit{Faunistische Evaluierung von Blühflächen} (siehe Abbildung \ref{fig:BluehstreifenInBayern}) haben sowohl die Blühfläche als auch der Einsaat zwischen 2008 und 2010 deutlich zugenommen\cite{Wagner2014}. Ein häufig auftretendes Problem bei der Anlage von Blühstreifen besteht darin, dass es oft an Informationen über geeignete Standorte und geeignetes Saatgut mangelt. Es fehlt oft an Fachwissen und Erfahrung, um die Bodenbeschaffenheit, die Witterungsbedingungen und andere Faktoren zu berücksichtigen, die für die erfolgreiche Anlage eines Blühstreifens von Bedeutung sind. Zudem kann es schwierig sein, die Kosten für die Anlage und Pflege der Blühstreifen zu tragen. Die Blühstreifenrechner-App soll diese Probleme lösen und Bienen Interessierten eine gezielte und kosteneffektive Möglichkeit bieten, Blühstreifen anzulegen und somit einen wichtigen Beitrag zum Schutz von Bienen und anderen Bestäubern zu leisten.
 
 
-<p align="center">
-<img height="400" width="600"alt="BluehstreifenInBayern.png" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/BluehstreifenInBayern.png
-"><br>
-</p>
+![Räumliche Verteilung der zwischen 2008 und 2010 angelegten Blühflächen in
+Bayern. Quelle: nach Faunistische Evaluierung von Blühflächen](https://github.com/feyzakeles/Projekt-1/blob/main/images/BluehstreifenInBayern.png)
+
 
 ## Zielsetzung
 Das Ziel dieser App ist es, Naturinteressierte eine einfache und zuverlässige Plattform zu bieten, um Blühstreifen gezielt und erfolgreich anzulegen. Die App soll dabei helfen, die geeignetsten Standorte für die Anlage von Blühstreifen zu finden, indem sie Informationen über die Bodenbeschaffenheit, CO2-Emissionen und weitere Faktoren liefert, die für das Wachstum der Bienenweiden von Bedeutung sind. Zudem soll die App eine Auswahl an geeignetem Saatgut bereitstellen und dabei helfen, die CO2-Menge, Saatgut sowie die Pflege der Blühstreifen zu kalkulieren. Die App soll auch Informationen über die Auswirkungen der Blühstreifen auf die Biodiversität und den Naturschutz liefern. Durch die Nutzung der Blühstreifenrechner-App sollen Nutzenden dazu befähigt werden, einen positiven Beitrag zum Schutz von Bienen und anderen Bestäubern und zur Förderung der Biodiversität zu leisten.
