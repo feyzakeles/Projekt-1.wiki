@@ -97,10 +97,11 @@ Der Blühstreifenrechner soll die Naturinteressierten eine einfache und gebrauch
         _Als Tierschutzverband möchte ich die Öffentlichkeit für die Bedeutung von Blühstreifen sensibilisieren._
         
 
+Weitere sind in [Miro](https://miro.com/app/board/uXjVPPetzBg=/) verfügbar.
 
 ## Nutzungskontexte
 Der Nutzungskontext wurde nach ISO 9241, Teil 210 gearbeitet. Daraus ergibt sich, dass der wichtigen Stakeholder die Naturinteressierten sind. Zu dieser Gruppe zählen auch die Bieneninteressierten, weil der Fokus dieses Themas auf das Aussterben der Bienen liegt. Die Abbildung zeigt, dass die Nutzende und sonstige andere Stakeholder bekannt sein müssen und ihre Merkmale, Ziele, Arbeitsaufgaben und die Umgebung des Systems beschrieben werden sollten. Zu den verschiedenen Merkmalen, die identifiziert wurden, gehören unter anderem 
-das Interesse von Nutzenden an der Natur bzw. an Bienen. Das Ziel ist, die Artenvielfalt zu fördern und zur Erhaltung von Insektenpopulationen beizutragen. Darüber hinaus zählen zu den Aufgaben die Planung und Erstellung von Blühstreifen, die Bereitstellung der Informationen über Bienen und ihre Pflege sowie die Empfehlung von Bienenweiden nach Regionen. Die App sollte in unterschiedlichen Endgeräten (Smartphones, Laptops, Tablets) mit Internetverbindung verfügbar sein. Für die Ansicht der Nutzungskontexte kann auf:   https://miro.com/app/board/uXjVPPetzBg=/ zugegriffen werden.
+das Interesse von Nutzenden an der Natur bzw. an Bienen. Das Ziel ist, die Artenvielfalt zu fördern und zur Erhaltung von Insektenpopulationen beizutragen. Darüber hinaus zählen zu den Aufgaben die Planung und Erstellung von Blühstreifen, die Bereitstellung der Informationen über Bienen und ihre Pflege sowie die Empfehlung von Bienenweiden nach Regionen. Die App sollte in unterschiedlichen Endgeräten (Smartphones, Laptops, Tablets) mit Internetverbindung verfügbar sein. Für die Ansicht der Nutzungskontexte kann auf: [Miro](https://miro.com/app/board/uXjVPPetzBg=/) zugegriffen werden.
 
 ![Nutzungskontexte](https://github.com/feyzakeles/Projekt-1/blob/main/images/Nutzungskontext.png)
 
