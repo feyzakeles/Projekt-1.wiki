@@ -17,5 +17,9 @@ Bayern. Quelle: nach Faunistische Evaluierung von Blühflächen \cite{Wagner2014
     \label{fig:BluehstreifenInBayern}
 \end{figure}
 
+<p align="center">
+<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215883572-efcc2c7d-9b73-4f9e-afdb-f048c86c0e76.png"><br>
+</p>
+
 ## Zielsetzung
 Das Ziel dieser App ist es, Naturinteressierte eine einfache und zuverlässige Plattform zu bieten, um Blühstreifen gezielt und erfolgreich anzulegen. Die App soll dabei helfen, die geeignetsten Standorte für die Anlage von Blühstreifen zu finden, indem sie Informationen über die Bodenbeschaffenheit, CO2-Emissionen und weitere Faktoren liefert, die für das Wachstum der Bienenweiden von Bedeutung sind. Zudem soll die App eine Auswahl an geeignetem Saatgut bereitstellen und dabei helfen, die CO2-Menge, Saatgut sowie die Pflege der Blühstreifen zu kalkulieren. Die App soll auch Informationen über die Auswirkungen der Blühstreifen auf die Biodiversität und den Naturschutz liefern. Durch die Nutzung der Blühstreifenrechner-App sollen Nutzenden dazu befähigt werden, einen positiven Beitrag zum Schutz von Bienen und anderen Bestäubern und zur Förderung der Biodiversität zu leisten.
