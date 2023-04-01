@@ -22,6 +22,7 @@ pe entspricht und ihre Ziele erreicht. Die Fokussierung auf Bienen und deren Bed
 für die Umwelt kann dabei helfen, das Bewusstsein für den Umweltschutz und den Schutz
 der Artenvielfalt zu fördern.
 
+![Stakeholderanalyse](https://github.com/feyzakeles/Projekt-1/blob/80e5290c4a781ade48ca2013a88be856aacdf88c/images/Projekt%201%20-%20Doma%CC%88nenrecherche.jpg)
 
 ## Flussdiagramm
 
