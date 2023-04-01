@@ -1,3 +1,13 @@
+Das Kapitel befasst sich mit der Struktur und Organisation des Programmcodes sowie der Systemarchitektur und der Funktionsweise des Systems im Allgemeinen. In diesem Kapitel werden die verschiedenen Komponenten der Anwendung sowie ihre Beziehungen und Interaktionen miteinander dargestellt.
+
+Eine wichtige Komponente der Programmstruktur ist die Systemarchitektur, die beschreibt, wie die verschiedenen Module und Komponenten der Anwendung miteinander interagieren. In diesem Kapitel werden die wichtigsten Komponenten des Systems dargestellt, wie beispielsweise das Backend, die Datenbank und das Frontend.
+
+Eine weitere Methode, um die Programmstruktur zu analysieren, ist die Hierarchical Task Analysis (HTA). Hierbei werden die einzelnen Aufgaben und Funktionen des Systems in einer hierarchischen Struktur dargestellt, um die Beziehungen zwischen den verschiedenen Funktionen und Prozessen des Systems zu verdeutlichen.
+
+Ein Proof of Concept (POC) ist eine weitere wichtige Komponente, um die Programmstruktur zu analysieren. Hierbei wird ein Teil des Systems prototypisch implementiert, um die Machbarkeit und Funktionstüchtigkeit zu überprüfen und eventuelle Probleme und Herausforderungen frühzeitig zu identifizieren und zu lösen.
+
+Abschließend werden in diesem Kapitel auch die Alleinstellungsmerkmale (Unique Selling Points, USP) der Anwendung herausgearbeitet. Hierbei werden die besonderen Funktionen und Eigenschaften der Anwendung hervorgehoben, die sie von anderen Anwendungen abheben und ihren Mehrwert für die Nutzerinnen und Nutzer verdeutlichen.
+
 ## Systemarchitektur
 Die Systemarchitektur unterteilt das System in Teilsysteme und deren Komponenten. Sie beschreibt die Systemstruktur und die Schnittstellen. Die Systemarchitektur ermöglicht eine umfassende Sicht auf das System. Die untere Abbildung zeigt die Systemarchitektur von Healthybee.
 
