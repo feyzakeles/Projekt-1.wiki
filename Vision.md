@@ -9,16 +9,10 @@ Die Motivation für die Entwicklung einer Blühstreifenrechner-App liegt in der 
 
 Laut der Ergebnisse des Forschungsprojekts für die \textit{Faunistische Evaluierung von Blühflächen} (siehe Abbildung \ref{fig:BluehstreifenInBayern}) haben sowohl die Blühfläche als auch der Einsaat zwischen 2008 und 2010 deutlich zugenommen\cite{Wagner2014}. Ein häufig auftretendes Problem bei der Anlage von Blühstreifen besteht darin, dass es oft an Informationen über geeignete Standorte und geeignetes Saatgut mangelt. Es fehlt oft an Fachwissen und Erfahrung, um die Bodenbeschaffenheit, die Witterungsbedingungen und andere Faktoren zu berücksichtigen, die für die erfolgreiche Anlage eines Blühstreifens von Bedeutung sind. Zudem kann es schwierig sein, die Kosten für die Anlage und Pflege der Blühstreifen zu tragen. Die Blühstreifenrechner-App soll diese Probleme lösen und Bienen Interessierten eine gezielte und kosteneffektive Möglichkeit bieten, Blühstreifen anzulegen und somit einen wichtigen Beitrag zum Schutz von Bienen und anderen Bestäubern zu leisten.
 
-\begin{figure} [!htbp]
-    \centering
-    \includegraphics [width=100mm]{Images/BluehstreifenInBayern.png}
-    \caption{Räumliche Verteilung der zwischen 2008 und 2010 angelegten Blühflächen in
-Bayern. Quelle: nach Faunistische Evaluierung von Blühflächen \cite{Wagner2014}}
-    \label{fig:BluehstreifenInBayern}
-\end{figure}
 
 <p align="center">
-<img height="400" width="600"alt="bee.jpg" src="https://user-images.githubusercontent.com/32927216/215883572-efcc2c7d-9b73-4f9e-afdb-f048c86c0e76.png"><br>
+<img height="400" width="600"alt="BluehstreifenInBayern.png" src="https://github.com/feyzakeles/Projekt-1/blob/main/images/BluehstreifenInBayern.png
+"><br>
 </p>
 
 ## Zielsetzung
