@@ -1,7 +1,7 @@
 ## Systemarchitektur
 Die Systemarchitektur unterteilt das System in Teilsysteme und deren Komponenten. Sie beschreibt die Systemstruktur und die Schnittstellen. Die Systemarchitektur ermöglicht eine umfassende Sicht auf das System. Die untere Abbildung zeigt die Systemarchitektur von Healthybee.
 
-![Systemarchitektur](https://github.com/feyzakeles/Projekt-1/blob/main/images/BluehstreifenInBayern.png)
+![Systemarchitektur](https://github.com/feyzakeles/Projekt-1/blob/d4920a43eda4f54cc6eae6a4c481a76ad0fdfdc1/images/Systemarchitektur.png)
 
 Die Architektur besteht aus drei Hauptkomponenten: dem Backend-Server, der MySQL-Datenbank und dem React Native Frontend. Die Backend- und Datenbankkomponenten können auf einem Server gehostet werden, während das Frontend auf mobilen Geräten ausgeführt wird.
 
