@@ -23,12 +23,16 @@ Dieses Projekt hat zum Ziel, Landwirten und anderen Akteuren im ländlichen Raum
 ## Use Case Diagramm
 
 
+## Essential Use Case
+
+
+## User Story
 
 ## User Story Mapping
 
 
 
-## Personna
+## Persona
 
 
 
